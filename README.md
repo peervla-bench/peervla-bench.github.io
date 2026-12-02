@@ -73,6 +73,18 @@ Create a 1200x630px social preview image at `static/images/social_preview.png`.
 - Replace the favicon in `static/images/`
 - Works with GitHub Pages
 
+## Local preview
+
+From this repository's root, run:
+
+```bash
+python3 scripts/preview.py --port 8765
+```
+
+Open [http://127.0.0.1:8765/](http://127.0.0.1:8765/). The server binds only to loopback, blocks dotfiles and directory listings, and disables caching so edits appear after reloading. Stop it with Ctrl+C in the terminal when finished. Use a different port if that port is occupied.
+
+The original component examples are preserved in `index-template.html`.
+
 ## Acknowledgments
 Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
 

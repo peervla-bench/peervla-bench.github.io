@@ -1,0 +1,33 @@
+/* Publication figures, tables, and paired-video carousel layout. */
+.section-links { gap: .75rem 1.5rem; }
+.publication-links .link-block { margin: .35rem; }
+#main-content > .section[id] { scroll-margin-top: 1rem; }
+.content figure.paper-figure { margin: 2rem 0; }
+.paper-figure figcaption { margin-top: .75rem; font-size: .95rem; color: var(--text-secondary); }
+.content figure.failure-figure { max-width: 760px; margin-left: auto; margin-right: auto; }
+.paper-table { margin: 1.5rem 0 2.5rem; }
+.paper-table:focus-visible, .metric-notes > summary:focus-visible, .taxonomy-notes > summary:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
+.paper-table td, .paper-table th { vertical-align: middle; }
+.results-table td, .results-table thead th { white-space: nowrap; text-align: center; }
+.results-table th[scope="row"] { min-width: 11rem; }
+.mean-tts { text-decoration: overline; }
+.metric-notes, .taxonomy-notes { margin: 1.5rem 0 2rem; }
+.oracle-showcase > .container { max-width: none; width: 100%; }
+.oracle-showcase .hero-body { padding-left: clamp(1rem, 3vw, 3rem); padding-right: clamp(1rem, 3vw, 3rem); }
+.oracle-carousel { width: 100%; }
+.oracle-carousel :is(.slider-page, .slider-navigation-previous, .slider-navigation-next):focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
+.oracle-carousel .oracle-pair { gap: .75rem; padding: .35rem; min-width: 0; }
+.oracle-carousel .oracle-pair video { aspect-ratio: 16 / 9; object-fit: contain; }
+.oracle-carousel:not(.is-ready) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media screen and (max-width: 900px) {
+  .oracle-carousel:not(.is-ready) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 600px) {
+  .oracle-carousel:not(.is-ready) { display: block; }
+  .section-links { gap: .6rem 1rem; font-size: .95rem; }
+  #overview .hero-body, .leaderboard-page .hero-body { padding-left: 1rem; padding-right: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
