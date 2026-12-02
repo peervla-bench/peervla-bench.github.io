@@ -1,115 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Original component examples: index-template.html -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
+
   <!-- Primary Meta Tags -->
   <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES"> -->
+  <meta name="description" content="PeerVLA-Bench evaluates collaborative manipulation among independent VLA agents across tasks, robot roles, and team configurations.">
   <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
+  <!-- <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI"> -->
   <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
+  <!-- <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME"> -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- <meta name="language" content="English"> -->
+
   <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="website">
   <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME"> -->
+  <meta property="og:title" content="PeerVLA-Bench">
+  <meta property="og:description" content="Evaluating Independent VLA Agents for Collaborative Manipulation">
   <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
+  <!-- <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"> -->
+  <meta property="og:image" content="https://peervla-bench.github.io/static/images/peervla/tasks.png">
+  <!-- <meta property="og:image:width" content="1200"> -->
+  <!-- <meta property="og:image:height" content="630"> -->
+  <meta property="og:image:alt" content="Eight collaborative manipulation tasks and their layouts">
+  <!-- <meta property="article:published_time" content="2024-01-01T00:00:00.000Z"> -->
+  <!-- <meta property="article:author" content="FIRST_AUTHOR_NAME"> -->
+  <!-- <meta property="article:section" content="Research"> -->
+  <!-- <meta property="article:tag" content="KEYWORD1"> -->
+  <!-- <meta property="article:tag" content="KEYWORD2"> -->
 
   <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
+  <!-- <meta name="twitter:card" content="summary_large_image"> -->
   <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
+  <!-- <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE"> -->
   <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
+  <!-- <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE"> -->
   <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
+  <!-- <meta name="twitter:title" content="PAPER_TITLE"> -->
   <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
+  <!-- <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS"> -->
   <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
+  <!-- <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png"> -->
+  <!-- <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview"> -->
 
   <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
+  <!-- <meta name="citation_title" content="PAPER_TITLE"> -->
+  <!-- <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST"> -->
+  <!-- <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST"> -->
+  <!-- <meta name="citation_publication_date" content="2024"> -->
+  <!-- <meta name="citation_conference_title" content="CONFERENCE_NAME"> -->
+  <!-- <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf"> -->
+
   <!-- Additional SEO -->
   <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
+  <!-- <meta name="msapplication-TileColor" content="#2563eb"> -->
+  <!-- <meta name="apple-mobile-web-app-capable" content="yes"> -->
+  <!-- <meta name="apple-mobile-web-app-status-bar-style" content="default"> -->
+
   <!-- Preconnect for performance -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <!-- <link rel="preconnect" href="https://ajax.googleapis.com"> -->
+  <!-- <link rel="preconnect" href="https://documentcloud.adobe.com"> -->
+  <!-- <link rel="preconnect" href="https://cdn.jsdelivr.net"> -->
 
+  <!-- Browser tab title -->
+  <title>PeerVLA-Bench: Evaluating Independent VLA Agents for Collaborative Manipulation</title>
 
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
   <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
+  <link rel="icon" type="image/svg+xml" href="static/images/peervla/favicon.svg">
+  <!-- <link rel="apple-touch-icon" href="static/images/favicon.ico"> -->
+
   <!-- Critical CSS - Load synchronously -->
   <link rel="stylesheet" href="static/css/bulma.min.css">
   <link rel="stylesheet" href="static/css/index.css">
-  
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/peervla.css">
+
   <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-  
+  <!-- <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> -->
+  <!-- <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> -->
+  <!-- <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> -->
+  <!-- <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"> -->
+
+  <!-- Stylesheet fallback when JavaScript is disabled -->
+  <!--
+    <noscript>
+      <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+      <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+      <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    </noscript>
+  -->
+
   <!-- Fonts - Optimized loading -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
   <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <!-- <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script> -->
+  <!-- <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script> -->
+  <!-- <script defer src="static/js/fontawesome.all.min.js"></script> -->
   <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
+  <!-- <script defer src="static/js/bulma-slider.min.js"></script> -->
   <script defer src="static/js/index.js"></script>
-  
+
   <!-- Structured Data for Academic Papers -->
+  <!--
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -156,14 +157,16 @@
         "name": "RESEARCH_AREA_1"
       },
       {
-        "@type": "Thing", 
+        "@type": "Thing",
         "name": "RESEARCH_AREA_2"
       }
     ]
   }
   </script>
-  
+  -->
+
   <!-- Website/Organization Structured Data -->
+  <!--
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -177,344 +180,296 @@
     ]
   }
   </script>
+  -->
 </head>
 <body>
-
-
   <!-- Scroll to Top Button -->
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">↑</button>
 
   <main id="main-content">
-  <section class="hero">
-    <div class="hero-body">
+    <!-- Project header -->
+    <section class="hero" id="overview">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h1 class="title is-1 publication-title">PeerVLA-Bench:<br>Evaluating Independent VLA Agents for Collaborative Manipulation</h1>
+          <div class="is-size-5 publication-authors"><span class="author-block">Anonymous Authors</span></div>
+          <div class="publication-links">
+            <span class="link-block is-inline-block"><button class="button is-normal is-rounded is-dark" disabled>Paper · Coming soon</button></span>
+            <span class="link-block is-inline-block"><button class="button is-normal is-rounded is-dark" disabled>Code · Coming soon</button></span>
+            <span class="link-block is-inline-block"><a class="button is-normal is-rounded is-dark" href="leaderboard.html">Leaderboard · Coming soon</a></span>
+          </div>
+          <nav class="section-links is-flex is-flex-wrap-wrap is-justify-content-center mt-5" aria-label="Page sections">
+            <a href="#abstract">Abstract</a><a href="#methods">Methods</a><a href="#benchmark">Benchmark</a><a href="#experiments">Experiments and Results</a><a href="#discussion">Discussion</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Task carousel. Each sliding column holds two videos; three columns show six panes on desktop. -->
+    <section class="hero teaser oracle-showcase" aria-label="Collaborative task demonstrations">
+      <div class="container">
+        <div class="hero-body">
+          <div id="task-carousel" class="carousel results-carousel oracle-carousel" aria-label="Oracle task demonstrations">
+          <div class="item oracle-pair is-flex is-flex-direction-column m-2">
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Stack without a target"><source src="static/videos/oracles/collaborative_split_reach_stack_unordered_no_target.mp4" type="video/mp4"></video>
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Stack in a target region"><source src="static/videos/oracles/collaborative_split_reach_stack_unordered_target_region.mp4" type="video/mp4"></video>
+          </div>
+          <div class="item oracle-pair is-flex is-flex-direction-column m-2">
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Reciprocal sort"><source src="static/videos/oracles/collaborative_split_reach_reciprocal_sort.mp4" type="video/mp4"></video>
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Transfer and store"><source src="static/videos/oracles/collaborative_split_reach_transfer_store_in_fixed_bin.mp4" type="video/mp4"></video>
+          </div>
+          <div class="item oracle-pair is-flex is-flex-direction-column m-2">
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Co-push"><source src="static/videos/oracles/collaborative_co_push_large_plank.mp4" type="video/mp4"></video>
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Co-balance"><source src="static/videos/oracles/collaborative_co_balance_handled_block.mp4" type="video/mp4"></video>
+          </div>
+          <div class="item oracle-pair is-flex is-flex-direction-column m-2">
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Three-robot sort: cubes near"><source src="static/videos/oracles/collaborative_three_robot_split_reach_bin_sort_cubes_near.mp4" type="video/mp4"></video>
+            <video class="is-block" controls muted loop playsinline preload="metadata" aria-label="Oracle demonstration: Three-robot sort: bins near"><source src="static/videos/oracles/collaborative_three_robot_split_reach_bin_sort_bins_near.mp4" type="video/mp4"></video>
+          </div>
+          </div>
+          <div class="has-text-centered mt-4 mb-5"><button id="carousel-pause" class="button is-small" type="button" aria-pressed="false">Pause rotation</button></div>
+          <h2 class="subtitle has-text-centered">PeerVLA-Bench evaluates independent VLA agents across tasks requiring collaboration, with matched controls and diagnostics to interpret their performance.</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paper abstract -->
+    <section class="section hero is-light" id="abstract">
       <div class="container is-max-desktop">
         <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
-            </div>
+          <div class="column is-four-fifths">
+            <h2 class="title is-3 has-text-centered">Abstract</h2>
+            <div class="content has-text-justified"><p>General-purpose embodied agents should be capable of collaborating in ad hoc heterogeneous teams, adapting to unfamiliar partners, varying team sizes, and changing roles without retraining or redesign. Recent advances in vision-language-action (VLA) models offer a promising foundation for such adaptability by enabling generalization of language-conditioned manipulation across tasks, objects, and environments. However, despite their strong performance on individual manipulation tasks, it remains unclear whether VLA-based agents can collaborate effectively across tasks, roles, and team configurations. We introduce PeerVLA-Bench, a benchmark for evaluating collaborative manipulation among independently operating VLA agents. PeerVLA-Bench comprises eight collaborative tasks and evaluates agents using a single policy checkpoint across tasks, roles, and team configurations, without privileged partner information or explicit communication. Eight matched single-arm competency tasks separate collaboration failures from missing manipulation skills, while two workspace-contention diagnostics measure multi-policy interference. Across four VLA checkpoints, π0.5, G0.5, Cosmos Nano, and Cosmos Edge, the agents achieve only 13/320 collaborative successes (4.1%) versus 39.7% on matched single-arm tasks, while adding a second active policy never improves success and increases completion time whenever both configurations succeed. These results reveal a substantial gap between individual manipulation competence and effective collaboration, motivating agents that can coordinate safely and effectively with independent partners without task-specific redesign.</p></div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
+    <!-- End paper abstract -->
 
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
+    <!-- Methods -->
+    <section class="section" id="methods">
+      <div class="container is-max-desktop content">
+        <h2 class="title is-3 has-text-centered">Methods</h2>
+        <p>PeerVLA-Bench studies collaboration between independently operating embodied agents. Each agent controls only its own robot and receives its own task instruction, camera observations, and proprioception. Agents do not receive privileged access to a partner's observations, state, intended actions, or controller internals, and do not exchange explicit messages. Coordination must arise through the shared physical environment.</p>
+        <figure class="paper-figure">
+          <a class="image" href="static/images/peervla/main_fig_PeerVLA-Bench_2o.png" target="_blank" rel="noopener" aria-label="Open the independent-agent overview at full size"><img src="static/images/peervla/main_fig_PeerVLA-Bench_2o.png" alt="Two independent agents receive their own camera observations, proprioception, and task instructions, then act in a shared simulated environment." loading="lazy" width="2200"></a>
+          <figcaption>Independent embodied VLA agents interact through a shared environment on tasks that require collaboration.</figcaption>
+        </figure>
+        <p>A single policy checkpoint is evaluated across tasks and robot roles, targeting transferable collaborative capability rather than task-specific or role-specific policies. Matched single-arm competency tasks assess prerequisite manipulation skills, while separate workspace-contention diagnostics examine the effect of an additional active robot on individually solvable tasks.</p>
+      </div>
+    </section>
 
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
+    <!-- Benchmark -->
+    <section class="section hero is-light" id="benchmark">
+      <div class="container is-max-desktop content">
+        <h2 class="title is-3 has-text-centered">Benchmark</h2>
+        <h3 class="title is-4">Design principles</h3>
+        <ul>
+          <li><strong>Collaboration-necessary tasks.</strong> No single-agent solution exists.</li>
+          <li><strong>Matched single-arm competency tasks.</strong> Each collaborative task has a matched single-arm task to assess prerequisite manipulation skills.</li>
+          <li><strong>Independent agents.</strong> Each participant acts through its own policy from its own observations, without privileged partner information or explicit communication.</li>
+          <li><strong>Generalist policies.</strong> The same checkpoint is evaluated across tasks and robot roles, rather than substituting task-specific or role-specific policies.</li>
+          <li><strong>Outcome-based evaluation.</strong> Success is defined by the physical outcome, allowing feasible alternative strategies rather than prescribing an action sequence or division of roles.</li>
+        </ul>
+        <h3 class="title is-4">Tasks</h3>
+        <p>The collaborative suite comprises eight collaboration-necessary tasks:</p>
+        <figure class="paper-figure">
+          <a class="image" href="static/images/peervla/tasks.png" target="_blank" rel="noopener" aria-label="Open all eight task images and layouts at full size"><img src="static/images/peervla/tasks.png" alt="Eight tasks in a two-by-four grid, each with a simulation image and top-down layout: two stacking tasks, reciprocal sort, transfer and store, co-push, co-balance, and two three-robot sorting layouts." loading="lazy" width="2520" height="1912"></a>
+          <figcaption>Eight collaboration-necessary tasks, with rendered scenes and bird's-eye layouts.</figcaption>
+        </figure>
+        <!--
+        <h3 class="title is-4">Task taxonomy</h3>
+        <div class="table-container paper-table">
+          <table class="table is-striped is-fullwidth">
+            <caption>Tasks and taxonomy</caption>
+            <thead><tr><th scope="col">Collaborative task</th><th scope="col">Matched single-arm task</th><th scope="col">Mechanism</th><th scope="col">Coupling types</th><th scope="col">Coordination types</th><th scope="col">Skills</th></tr></thead>
+            <tbody>
+              <tr><td colspan="6">TODO: Add revised task mappings.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- Experiments and results -->
+    <section class="section" id="experiments">
+      <div class="container is-max-desktop content">
+        <h2 class="title is-3 has-text-centered">Experiments and Results</h2>
+        <p>We evaluate four generalist VLA checkpoints, π0.5, G0.5, Cosmos Nano, and Cosmos Edge, without benchmark-specific fine-tuning. Experiments use two or three physically separate DROID-style embodiments in Isaac Lab. Each embodiment has a Franka arm, a Robotiq 2F-85 gripper, a wrist camera, and two fixed external cameras. All baselines execute controller targets at 15 Hz in simulated time.</p>
+        <p>The primary evaluation uses ten trials per collaborative and competency task, with a 90-second timeout. Primary collaborative evaluations deploy independent instances of the same checkpoint on all participants. Supporting experiments examine manipulation competency, workspace contention, and heterogeneous-policy teams separately.</p>
+        <details class="metric-notes" open>
+          <summary class="is-clickable has-text-weight-semibold">Table metrics</summary>
+          <p class="mt-4"><strong>SR</strong>: successes / trials. <strong><span class="mean-tts">TTS</span></strong>: Mean completion time over successful trials (mean time to success). <strong>CT</strong>: number of trials with at least one observed robot-robot contact. <strong>CR</strong>: mean per-trial percentage of sampled control steps with contact. <strong>PCR</strong>: step-pooled contact percentage, total contact-positive steps divided by total sampled steps. Overall SR and CR weight tasks equally. -- denotes undefined or inapplicable values. Arrows indicate the preferred direction.</p>
+        </details>
+
+        <h3 class="title is-4">Collaborative tasks</h3>
+        <p>Across 320 collaborative trials, the four baselines achieve 13 successes (4.1%). Cosmos Nano performs best with 11/80 successes (13.8%), while π0.5 and G0.5 each achieve 1/80 and Cosmos Edge achieves none.</p>
+<div class="table-container paper-table" tabindex="0" role="region" aria-label="Collaborative task results">
+          <table id="collaborative-results" class="table is-striped is-hoverable is-fullwidth results-table">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Collaborative task results</caption>
+            <thead><tr><th rowspan="2" scope="col">Task</th><th colspan="5" scope="colgroup">π0.5</th><th colspan="5" scope="colgroup">G0.5</th><th colspan="5" scope="colgroup">Cosmos Nano</th><th colspan="5" scope="colgroup">Cosmos Edge</th></tr>
+              <tr><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Stack, no target</th><td>0/10</td><td>--</td><td>8/10</td><td>9.3</td><td>9.3</td><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td><td>4/10</td><td>53.12</td><td>10/10</td><td>22.4</td><td>23.9</td><td>0/10</td><td>--</td><td>7/10</td><td>15.0</td><td>15.0</td></tr>
+              <tr><th scope="row">Stack, target</th><td>1/10</td><td>82.20</td><td>10/10</td><td>19.8</td><td>19.8</td><td>0/10</td><td>--</td><td>10/10</td><td>35.5</td><td>35.5</td><td>0/10</td><td>--</td><td>7/10</td><td>23.7</td><td>23.7</td><td>0/10</td><td>--</td><td>10/10</td><td>28.1</td><td>28.1</td></tr>
+              <tr><th scope="row">Transfer to bin</th><td>0/10</td><td>--</td><td>9/10</td><td>19.4</td><td>19.4</td><td>1/10</td><td>61.20</td><td>10/10</td><td>43.7</td><td>44.5</td><td>7/10</td><td>49.36</td><td>9/10</td><td>20.2</td><td>22.7</td><td>0/10</td><td>--</td><td>10/10</td><td>16.1</td><td>16.1</td></tr>
+              <tr><th scope="row">Reciprocal sort</th><td>0/10</td><td>--</td><td>8/10</td><td>6.6</td><td>6.6</td><td>0/10</td><td>--</td><td>5/10</td><td>3.0</td><td>3.0</td><td>0/10</td><td>--</td><td>9/10</td><td>4.3</td><td>4.3</td><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td></tr>
+              <tr><th scope="row">Three-robot sort, bins near</th><td>0/10</td><td>--</td><td>10/10</td><td>5.7</td><td>5.7</td><td>0/10</td><td>--</td><td>10/10</td><td>37.0</td><td>37.0</td><td>0/10</td><td>--</td><td>10/10</td><td>44.4</td><td>44.4</td><td>0/10</td><td>--</td><td>10/10</td><td>28.1</td><td>28.1</td></tr>
+              <tr><th scope="row">Three-robot sort, cubes near</th><td>0/10</td><td>--</td><td>10/10</td><td>7.7</td><td>7.7</td><td>0/10</td><td>--</td><td>10/10</td><td>36.7</td><td>36.7</td><td>0/10</td><td>--</td><td>10/10</td><td>46.2</td><td>46.2</td><td>0/10</td><td>--</td><td>10/10</td><td>30.5</td><td>30.5</td></tr>
+              <tr><th scope="row">Co-push</th><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td></tr>
+              <tr><th scope="row">Co-balance</th><td>0/10</td><td>--</td><td>1/10</td><td>0.3</td><td>0.1</td><td>0/10</td><td>--</td><td>9/10</td><td>34.3</td><td>44.6</td><td>0/10</td><td>--</td><td>6/10</td><td>17.9</td><td>27.7</td><td>0/10</td><td>--</td><td>6/10</td><td>10.2</td><td>9.5</td></tr>
+              <tr class="has-text-weight-bold"><th scope="row">Overall</th><td>1/80</td><td>--</td><td>56/80</td><td>8.6</td><td>9.2</td><td>1/80</td><td>--</td><td>54/80</td><td>23.8</td><td>22.8</td><td>11/80</td><td>--</td><td>61/80</td><td>22.4</td><td>23.7</td><td>0/80</td><td>--</td><td>53/80</td><td>16.0</td><td>16.5</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="paper-figure">
+          <a class="image" href="static/images/peervla/fig_collab_radar_contact.png" target="_blank" rel="noopener" aria-label="Open collaborative contact plots at full size"><img src="static/images/peervla/fig_collab_radar_contact.png" alt="Two radar plots compare contact rate and step-pooled contact rate across eight tasks and four models." loading="lazy"></a>
+          <figcaption>Robot-robot contact across the eight collaborative tasks: CR on the left and PCR on the right.</figcaption>
+        </figure>
+
+        <h3 class="title is-4">Single-arm manipulation competency</h3>
+        <p>Across 320 single-arm control trials, the four baselines achieve 127 successes (39.7%), compared with 13 successes (4.1%) on collaborative tasks. In eight policy-task pairs, a policy succeeds on at least 7/10 control trials but fails on every corresponding collaborative trial. Cosmos Nano achieves 10/10 successes on each single-arm sorting control, but 0/10 on each corresponding collaborative task: reciprocal sorting, three-robot sorting with bins near, and three-robot sorting with cubes near.</p>
+        <figure class="paper-figure">
+          <a class="image" href="static/images/peervla/fig_competency_vs_collab_pi.png" target="_blank" rel="noopener" aria-label="Open competency and collaboration comparison at full size"><img src="static/images/peervla/fig_competency_vs_collab_pi.png" alt="Success rates for four models across eight matched task pairs, with wide outlined bars for single-arm controls and thin solid bars for collaborative tasks." loading="lazy"></a>
+          <figcaption>Success on collaborative tasks and matched single-arm competency tasks, with ten trials per task and model.</figcaption>
+        </figure>
+<div class="table-container paper-table" tabindex="0" role="region" aria-label="Single-arm competency results">
+          <table id="competency-results" class="table is-striped is-hoverable is-fullwidth results-table">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Single-arm competency results</caption>
+            <thead><tr><th rowspan="2" scope="col">Task</th><th colspan="2" scope="colgroup">π0.5</th><th colspan="2" scope="colgroup">G0.5</th><th colspan="2" scope="colgroup">Cosmos Nano</th><th colspan="2" scope="colgroup">Cosmos Edge</th></tr>
+              <tr><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Stack, no target</th><td>5/10</td><td>44.05</td><td>0/10</td><td>--</td><td>7/10</td><td>28.25</td><td>1/10</td><td>68.00</td></tr>
+              <tr><th scope="row">Stack, target</th><td>1/10</td><td>80.27</td><td>0/10</td><td>--</td><td>6/10</td><td>57.27</td><td>0/10</td><td>--</td></tr>
+              <tr><th scope="row">Store in fixed bin</th><td>10/10</td><td>20.09</td><td>8/10</td><td>39.39</td><td>10/10</td><td>21.20</td><td>8/10</td><td>21.95</td></tr>
+              <tr><th scope="row">Sort cube to target</th><td>0/10</td><td>--</td><td>4/10</td><td>33.08</td><td>10/10</td><td>25.61</td><td>2/10</td><td>37.30</td></tr>
+              <tr><th scope="row">Match cube and bin, bin front</th><td>9/10</td><td>31.36</td><td>6/10</td><td>37.91</td><td>10/10</td><td>17.67</td><td>9/10</td><td>16.81</td></tr>
+              <tr><th scope="row">Match cube and bin, cube front</th><td>7/10</td><td>14.61</td><td>0/10</td><td>--</td><td>10/10</td><td>14.62</td><td>1/10</td><td>15.53</td></tr>
+              <tr><th scope="row">Guided push</th><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td></tr>
+              <tr><th scope="row">Top-handle lift balance control</th><td>2/10</td><td>61.00</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>1/10</td><td>81.40</td></tr>
+              <tr class="has-text-weight-bold"><th scope="row">Overall</th><td>34/80</td><td>--</td><td>18/80</td><td>--</td><td>53/80</td><td>--</td><td>22/80</td><td>--</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="title is-4">Workspace-contention experiments</h3>
+        <p>These experiments compare two active robots with a pooled single-robot baseline on tasks either robot could complete alone. Across all eight comparisons, the second active robot never improves success; successful execution takes longer whenever both configurations succeed.</p>
+        <details class="metric-notes">
+          <summary class="is-clickable has-text-weight-semibold">Comparison metrics</summary>
+          <p>Each policy-task comparison includes 20 both-robot trials and ten trials for each single-robot seat assignment.</p>
+          <p class="mt-4">ΔSR is both-robot SR minus pooled single-robot SR in percentage points. The time to success ratio, R<sub>TTS</sub>, is single-robot <span class="mean-tts">TTS</span> divided by both-robot <span class="mean-tts">TTS</span>, defined only when the single-robot and two-robot groups each have at least one successful trial.</p>
+        </details>
+        <figure class="paper-figure">
+          <a class="image" href="static/images/peervla/diagnostics_dumbbell_other_absent_20_10_10.png" target="_blank" rel="noopener" aria-label="Open workspace-contention comparisons at full size"><img src="static/images/peervla/diagnostics_dumbbell_other_absent_20_10_10.png" alt="Success, successful-trial completion time, and contact comparisons for the two stacking diagnostics across four models." loading="lazy"></a>
+          <figcaption>Workspace-contention comparisons between two active robots and pooled single-robot baselines. Each condition contains 20 trials.</figcaption>
+        </figure>
+<div class="table-container paper-table" tabindex="0" role="region" aria-label="Workspace-contention results">
+          <table id="diagnostic-results" class="table is-striped is-hoverable is-fullwidth results-table">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Workspace-contention results</caption>
+            <thead><tr><th rowspan="2" scope="col">Policy</th><th rowspan="2" scope="col">Diagnostic</th><th colspan="3" scope="colgroup">Success rate</th><th colspan="3" scope="colgroup"><span class="mean-tts">TTS</span> (s)</th><th colspan="3" scope="colgroup">Robot-robot contact (both)</th></tr><tr><th scope="col">Both</th><th scope="col">Single</th><th scope="col">ΔSR (pp) ↑</th><th scope="col">Both</th><th scope="col">Single</th><th scope="col">R<sub>TTS</sub> ↑</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">π0.5</th><td>Stack, no target</td><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
+              <tr><th scope="row">π0.5</th><td>Stack, target</td><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
+              <tr><th scope="row">G0.5</th><td>Stack, no target</td><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
+              <tr><th scope="row">G0.5</th><td>Stack, target</td><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
+              <tr><th scope="row">Cosmos Nano</th><td>Stack, no target</td><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
+              <tr><th scope="row">Cosmos Nano</th><td>Stack, target</td><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
+              <tr><th scope="row">Cosmos Edge</th><td>Stack, no target</td><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
+              <tr><th scope="row">Cosmos Edge</th><td>Stack, target</td><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="title is-4">Failure analysis</h3>
+        <p>Qualitative analysis identifies recurring failures involving role coordination, role allocation, shared-workspace coordination, and waiting.</p>
+        <figure class="paper-figure failure-figure">
+          <a class="image" href="static/images/peervla/failure_modes_tight.png" target="_blank" rel="noopener" aria-label="Open examples of observed failure modes at full size"><img src="static/images/peervla/failure_modes_tight.png" alt="Four examples show agents reaching for their partner's cube, competing for the same cube, obstructing a receiver's grasp, and reaching before a transfer begins." loading="lazy"></a>
+          <figcaption>Representative failures from the paper: role coordination, role allocation, shared-workspace coordination, and waiting.</figcaption>
+        </figure>
+
+        <h3 class="title is-4">Heterogeneous-policy teams</h3>
+        <p>We also evaluate two teams with heterogeneous policy pairings on the collaborative manipulation tasks. Cosmos Nano + π0.5 achieves a task-averaged SR of 11.25% (9/84 successes), compared with 3.75% (3/84) for π0.5 + Cosmos Edge.</p>
+        <p>Policy assignments are balanced with five trials per assignment on two-robot tasks and two trials per mixed permutation on three-robot layouts, yielding 84 trials per pairing. Overall SR weights the tasks equally.</p>
+<div class="table-container paper-table" tabindex="0" role="region" aria-label="Cosmos Nano + π0.5">
+          <table id="heterogeneous-results-1" class="table is-striped is-hoverable is-fullwidth results-table">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Cosmos Nano + π0.5</caption>
+            <thead><tr><th scope="col">Task</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Stack, no target</th><td>3/10</td><td>70.56</td><td>8/10</td><td>14.0</td><td>14.0</td></tr>
+              <tr><th scope="row">Stack, target</th><td>0/10</td><td>--</td><td>6/10</td><td>18.1</td><td>18.1</td></tr>
+              <tr><th scope="row">Transfer to bin</th><td>6/10</td><td>68.06</td><td>10/10</td><td>24.1</td><td>24.3</td></tr>
+              <tr><th scope="row">Reciprocal sort</th><td>0/10</td><td>--</td><td>3/10</td><td>0.4</td><td>0.4</td></tr>
+              <tr><th scope="row">3-robot sort, bins near</th><td>0/12</td><td>--</td><td>12/12</td><td>30.2</td><td>30.2</td></tr>
+              <tr><th scope="row">3-robot sort, cubes near</th><td>0/12</td><td>--</td><td>12/12</td><td>33.8</td><td>33.8</td></tr>
+              <tr><th scope="row">Co-push</th><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td></tr>
+              <tr><th scope="row">Co-balance</th><td>0/10</td><td>--</td><td>1/10</td><td>1.1</td><td>2.2</td></tr>
+              <tr class="has-text-weight-bold"><th scope="row">Overall</th><td>11.25%</td><td>--</td><td>52/84</td><td>15.2</td><td>17.7</td></tr>
+            </tbody>
+          </table>
+        </div>
+<div class="table-container paper-table" tabindex="0" role="region" aria-label="Cosmos Edge + π0.5">
+          <table id="heterogeneous-results-2" class="table is-striped is-hoverable is-fullwidth results-table">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Cosmos Edge + π0.5</caption>
+            <thead><tr><th scope="col">Task</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Stack, no target</th><td>1/10</td><td>88.33</td><td>6/10</td><td>18.8</td><td>18.8</td></tr>
+              <tr><th scope="row">Stack, target</th><td>0/10</td><td>--</td><td>10/10</td><td>28.2</td><td>28.2</td></tr>
+              <tr><th scope="row">Transfer to bin</th><td>2/10</td><td>61.93</td><td>9/10</td><td>21.2</td><td>20.5</td></tr>
+              <tr><th scope="row">Reciprocal sort</th><td>0/10</td><td>--</td><td>8/10</td><td>8.7</td><td>8.7</td></tr>
+              <tr><th scope="row">3-robot sort, bins near</th><td>0/12</td><td>--</td><td>12/12</td><td>21.4</td><td>21.4</td></tr>
+              <tr><th scope="row">3-robot sort, cubes near</th><td>0/12</td><td>--</td><td>12/12</td><td>38.4</td><td>38.4</td></tr>
+              <tr><th scope="row">Co-push</th><td>0/10</td><td>--</td><td>0/10</td><td>0.0</td><td>0.0</td></tr>
+              <tr><th scope="row">Co-balance</th><td>0/10</td><td>--</td><td>4/10</td><td>2.8</td><td>3.8</td></tr>
+              <tr class="has-text-weight-bold"><th scope="row">Overall</th><td>3.75%</td><td>--</td><td>61/84</td><td>17.4</td><td>19.5</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End paper abstract -->
+    </section>
 
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
+    <!-- Discussion and future work -->
+    <section class="section hero is-light" id="discussion">
+      <div class="container is-max-desktop content">
+        <h2 class="title is-3 has-text-centered">Discussion and Future Work</h2>
+        <p>The results reveal a substantial gap between individual manipulation competence and collaboration among independent VLA agents: Across four generalist checkpoints, agents achieve 39.7% success on single-arm controls but only 4.1% on matched collaborative tasks. On individually solvable tasks, an additional active robot never improves success and slows successful completion whenever both configurations succeed. Additionally, robot-robot contact remains frequent even when teams succeed. These experiments motivate the development of policies that can coordinate safely and effectively with independent partners.</p>
+        <p>The current study focuses on simulated robot-robot interaction without explicit communication. Future work will evaluate physical robots, heterogeneous embodiments, human partners, and communication-enabled teams while expanding the task suite to larger teams and new coupling mechanisms.</p>
       </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
+    </section>
 
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
+    <!-- BibTeX citation -->
+    <!--
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <div class="bibtex-header">
+          <h2 class="title">BibTeX</h2>
+          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+            <i class="fas fa-copy"></i>
+            <span class="copy-text">Copy</span>
+          </button>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End youtube video -->
-
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
-
-
-
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
-      </div>
-    </div>
-  </section>
-<!--End paper poster -->
-
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
+        <pre id="bibtex-code"><code>@article{YourPaperKey2024,
   title={Your Paper Title Here},
   author={First Author and Second Author and Third Author},
   journal={Conference/Journal Name},
   year={2024},
   url={https://your-domain.com/your-project-page}
 }</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
-        </div>
       </div>
-    </div>
-  </div>
-</footer>
+    </section>
+    -->
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  </main>
+  <!-- Template attribution -->
+  <footer class="footer">
+    <div class="container"><div class="columns is-centered"><div class="column is-8 content">
+      <p>Website adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a> and <a href="https://nerfies.github.io/" target="_blank" rel="noopener">Nerfies</a>. Modified for PeerVLA-Bench. The website template is licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+    </div></div></div>
+  </footer>
 
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+  <!-- Statcounter tracking code -->
+  <!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+  <!-- End of Statcounter Code -->
+</body>
+</html>
