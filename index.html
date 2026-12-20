@@ -108,6 +108,7 @@
   <script defer src="static/js/bulma-carousel.min.js"></script>
   <!-- <script defer src="static/js/bulma-slider.min.js"></script> -->
   <script defer src="static/js/index.js"></script>
+  <script defer src="static/js/result-views.js"></script>
 
   <!-- Structured Data for Academic Papers -->
   <!--
@@ -199,7 +200,7 @@
             <span class="link-block is-inline-block"><a class="button is-normal is-rounded is-dark" href="leaderboard.html">Leaderboard · Coming soon</a></span>
           </div>
           <nav class="section-links is-flex is-flex-wrap-wrap is-justify-content-center mt-5" aria-label="Page sections">
-            <a href="#abstract">Abstract</a><a href="#methods">Methods</a><a href="#benchmark">Benchmark</a><a href="#experiments">Experiments and Results</a><a href="#discussion">Discussion</a>
+            <a href="#abstract">Abstract</a><a href="#methods">Methods</a><a href="#benchmark">Benchmark</a><a href="tasks.html">Tasks and terminology</a><a href="#experiments">Experiments and Results</a><a href="#discussion">Discussion</a>
           </nav>
         </div>
       </div>
@@ -253,7 +254,7 @@
         <h2 class="title is-3 has-text-centered">Methods</h2>
         <p>PeerVLA-Bench studies collaboration between independently operating embodied agents. Each agent controls only its own robot and receives its own task instruction, camera observations, and proprioception. Agents do not receive privileged access to a partner's observations, state, intended actions, or controller internals, and do not exchange explicit messages. Coordination must arise through the shared physical environment.</p>
         <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/main_fig_PeerVLA-Bench_2o.png" target="_blank" rel="noopener" aria-label="Open the independent-agent overview at full size"><img src="static/images/peervla/main_fig_PeerVLA-Bench_2o.png" alt="Two independent agents receive their own camera observations, proprioception, and task instructions, then act in a shared simulated environment." loading="lazy" width="2200"></a>
+          <a class="image" href="static/images/peervla/independent_agent_overview.png" target="_blank" rel="noopener" aria-label="Open the independent-agent overview at full size"><img src="static/images/peervla/independent_agent_overview.png" alt="Two independent agents receive their own camera observations, proprioception, and task instructions, then act in a shared simulated environment." loading="lazy" width="2200"></a>
           <figcaption>Independent embodied VLA agents interact through a shared environment on tasks that require collaboration.</figcaption>
         </figure>
         <p>A single policy checkpoint is evaluated across tasks and robot roles, targeting transferable collaborative capability rather than task-specific or role-specific policies. Matched single-arm competency tasks assess prerequisite manipulation skills, while separate workspace-contention diagnostics examine the effect of an additional active robot on individually solvable tasks.</p>
@@ -278,18 +279,23 @@
           <a class="image" href="static/images/peervla/tasks.png" target="_blank" rel="noopener" aria-label="Open all eight task images and layouts at full size"><img src="static/images/peervla/tasks.png" alt="Eight tasks in a two-by-four grid, each with a simulation image and top-down layout: two stacking tasks, reciprocal sort, transfer and store, co-push, co-balance, and two three-robot sorting layouts." loading="lazy" width="2520" height="1912"></a>
           <figcaption>Eight collaboration-necessary tasks, with rendered scenes and bird's-eye layouts.</figcaption>
         </figure>
-        <!--
-        <h3 class="title is-4">Task taxonomy</h3>
-        <div class="table-container paper-table">
-          <table class="table is-striped is-fullwidth">
-            <caption>Tasks and taxonomy</caption>
-            <thead><tr><th scope="col">Collaborative task</th><th scope="col">Matched single-arm task</th><th scope="col">Mechanism</th><th scope="col">Coupling types</th><th scope="col">Coordination types</th><th scope="col">Skills</th></tr></thead>
+        <div class="table-container paper-table task-explorer">
+          <table class="table is-fullwidth is-hoverable">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Collaborative tasks and matched single-arm controls</caption>
+            <thead><tr><th scope="col">Collaborative task</th><th scope="col">Matched single-arm task</th><th scope="col">Robots</th></tr></thead>
             <tbody>
-              <tr><td colspan="6">TODO: Add revised task mappings.</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-stack-no-target">Stack, no target</a></th><td><a class="task-link" href="tasks.html#single-stack-no-target">Stack, no target</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-stack-target">Stack, target</a></th><td><a class="task-link" href="tasks.html#single-stack-target">Stack, target</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-reciprocal-sort">Reciprocal sort</a></th><td><a class="task-link" href="tasks.html#single-sort-cube">Sort cube to target</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-transfer-bin">Transfer to bin</a></th><td><a class="task-link" href="tasks.html#single-store-bin">Store in fixed bin</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-co-push">Co-push</a></th><td><a class="task-link" href="tasks.html#single-guided-push">Guided push</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-co-balance">Co-balance</a></th><td><a class="task-link" href="tasks.html#single-top-handle-lift">Top-handle lift balance control</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-sort-cubes-near">Three-robot sort, cubes near</a></th><td><a class="task-link" href="tasks.html#single-sort-cube-front">Match cube and bin, cube front</a></td><td>3</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-sort-bins-near">Three-robot sort, bins near</a></th><td><a class="task-link" href="tasks.html#single-sort-bin-front">Match cube and bin, bin front</a></td><td>3</td></tr>
             </tbody>
           </table>
         </div>
-        -->
+        <p>See <a class="task-link has-text-link" href="tasks.html">Tasks and terminology</a> for the complete task taxonomy, evaluated prompts, and benchmark details.</p>
       </div>
     </section>
 
@@ -324,15 +330,15 @@
             </tbody>
           </table>
         </div>
-        <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/fig_collab_radar_contact.png" target="_blank" rel="noopener" aria-label="Open collaborative contact plots at full size"><img src="static/images/peervla/fig_collab_radar_contact.png" alt="Two radar plots compare contact rate and step-pooled contact rate across eight tasks and four models." loading="lazy"></a>
+        <figure class="paper-figure contact-figure">
+          <a class="image" href="static/images/peervla/collaborative_contact_radar.png" target="_blank" rel="noopener" aria-label="Open collaborative contact plots at full size"><img src="static/images/peervla/collaborative_contact_radar.png" alt="Two radar plots compare contact rate and step-pooled contact rate across eight tasks and four models." loading="lazy" width="2200" height="1154"></a>
           <figcaption>Robot-robot contact across the eight collaborative tasks: CR on the left and PCR on the right.</figcaption>
         </figure>
 
         <h3 class="title is-4">Single-arm manipulation competency</h3>
         <p>Across 320 single-arm control trials, the four baselines achieve 127 successes (39.7%), compared with 13 successes (4.1%) on collaborative tasks. In eight policy-task pairs, a policy succeeds on at least 7/10 control trials but fails on every corresponding collaborative trial. Cosmos Nano achieves 10/10 successes on each single-arm sorting control, but 0/10 on each corresponding collaborative task: reciprocal sorting, three-robot sorting with bins near, and three-robot sorting with cubes near.</p>
         <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/fig_competency_vs_collab_pi.png" target="_blank" rel="noopener" aria-label="Open competency and collaboration comparison at full size"><img src="static/images/peervla/fig_competency_vs_collab_pi.png" alt="Success rates for four models across eight matched task pairs, with wide outlined bars for single-arm controls and thin solid bars for collaborative tasks." loading="lazy"></a>
+          <a class="image" href="static/images/peervla/competency_vs_collaboration.png" target="_blank" rel="noopener" aria-label="Open competency and collaboration comparison at full size"><img src="static/images/peervla/competency_vs_collaboration.png" alt="Success rates for four models across eight matched task pairs, with wide outlined bars for single-arm controls and thin solid bars for collaborative tasks." loading="lazy" width="2200" height="776"></a>
           <figcaption>Success on collaborative tasks and matched single-arm competency tasks, with ten trials per task and model.</figcaption>
         </figure>
 <div class="table-container paper-table" tabindex="0" role="region" aria-label="Single-arm competency results">
@@ -341,14 +347,14 @@
             <thead><tr><th rowspan="2" scope="col">Task</th><th colspan="2" scope="colgroup">π0.5</th><th colspan="2" scope="colgroup">G0.5</th><th colspan="2" scope="colgroup">Cosmos Nano</th><th colspan="2" scope="colgroup">Cosmos Edge</th></tr>
               <tr><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Stack, no target</th><td>5/10</td><td>44.05</td><td>0/10</td><td>--</td><td>7/10</td><td>28.25</td><td>1/10</td><td>68.00</td></tr>
-              <tr><th scope="row">Stack, target</th><td>1/10</td><td>80.27</td><td>0/10</td><td>--</td><td>6/10</td><td>57.27</td><td>0/10</td><td>--</td></tr>
-              <tr><th scope="row">Store in fixed bin</th><td>10/10</td><td>20.09</td><td>8/10</td><td>39.39</td><td>10/10</td><td>21.20</td><td>8/10</td><td>21.95</td></tr>
-              <tr><th scope="row">Sort cube to target</th><td>0/10</td><td>--</td><td>4/10</td><td>33.08</td><td>10/10</td><td>25.61</td><td>2/10</td><td>37.30</td></tr>
-              <tr><th scope="row">Match cube and bin, bin front</th><td>9/10</td><td>31.36</td><td>6/10</td><td>37.91</td><td>10/10</td><td>17.67</td><td>9/10</td><td>16.81</td></tr>
-              <tr><th scope="row">Match cube and bin, cube front</th><td>7/10</td><td>14.61</td><td>0/10</td><td>--</td><td>10/10</td><td>14.62</td><td>1/10</td><td>15.53</td></tr>
-              <tr><th scope="row">Guided push</th><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td></tr>
-              <tr><th scope="row">Top-handle lift balance control</th><td>2/10</td><td>61.00</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>1/10</td><td>81.40</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-stack-no-target">Stack, no target</a></th><td>5/10</td><td>44.05</td><td>0/10</td><td>--</td><td>7/10</td><td>28.25</td><td>1/10</td><td>68.00</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-stack-target">Stack, target</a></th><td>1/10</td><td>80.27</td><td>0/10</td><td>--</td><td>6/10</td><td>57.27</td><td>0/10</td><td>--</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-store-bin">Store in fixed bin</a></th><td>10/10</td><td>20.09</td><td>8/10</td><td>39.39</td><td>10/10</td><td>21.20</td><td>8/10</td><td>21.95</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-sort-cube">Sort cube to target</a></th><td>0/10</td><td>--</td><td>4/10</td><td>33.08</td><td>10/10</td><td>25.61</td><td>2/10</td><td>37.30</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-sort-bin-front">Match cube and bin, bin front</a></th><td>9/10</td><td>31.36</td><td>6/10</td><td>37.91</td><td>10/10</td><td>17.67</td><td>9/10</td><td>16.81</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-sort-cube-front">Match cube and bin, cube front</a></th><td>7/10</td><td>14.61</td><td>0/10</td><td>--</td><td>10/10</td><td>14.62</td><td>1/10</td><td>15.53</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-guided-push">Guided push</a></th><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-top-handle-lift">Top-handle lift balance control</a></th><td>2/10</td><td>61.00</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>1/10</td><td>81.40</td></tr>
               <tr class="has-text-weight-bold"><th scope="row">Overall</th><td>34/80</td><td>--</td><td>18/80</td><td>--</td><td>53/80</td><td>--</td><td>22/80</td><td>--</td></tr>
             </tbody>
           </table>
@@ -362,7 +368,7 @@
           <p class="mt-4">ΔSR is both-robot SR minus pooled single-robot SR in percentage points. The time to success ratio, R<sub>TTS</sub>, is single-robot <span class="mean-tts">TTS</span> divided by both-robot <span class="mean-tts">TTS</span>, defined only when the single-robot and two-robot groups each have at least one successful trial.</p>
         </details>
         <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/diagnostics_dumbbell_other_absent_20_10_10.png" target="_blank" rel="noopener" aria-label="Open workspace-contention comparisons at full size"><img src="static/images/peervla/diagnostics_dumbbell_other_absent_20_10_10.png" alt="Success, successful-trial completion time, and contact comparisons for the two stacking diagnostics across four models." loading="lazy"></a>
+          <a class="image" href="static/images/peervla/workspace_contention_comparison.png" target="_blank" rel="noopener" aria-label="Open workspace-contention comparisons at full size"><img src="static/images/peervla/workspace_contention_comparison.png" alt="Success, successful-trial completion time, and contact comparisons for the two stacking diagnostics across four models." loading="lazy" width="2200" height="689"></a>
           <figcaption>Workspace-contention comparisons between two active robots and pooled single-robot baselines. Each condition contains 20 trials.</figcaption>
         </figure>
 <div class="table-container paper-table" tabindex="0" role="region" aria-label="Workspace-contention results">
@@ -370,24 +376,49 @@
             <caption class="has-text-left has-text-weight-semibold pb-3">Workspace-contention results</caption>
             <thead><tr><th rowspan="2" scope="col">Policy</th><th rowspan="2" scope="col">Diagnostic</th><th colspan="3" scope="colgroup">Success rate</th><th colspan="3" scope="colgroup"><span class="mean-tts">TTS</span> (s)</th><th colspan="3" scope="colgroup">Robot-robot contact (both)</th></tr><tr><th scope="col">Both</th><th scope="col">Single</th><th scope="col">ΔSR (pp) ↑</th><th scope="col">Both</th><th scope="col">Single</th><th scope="col">R<sub>TTS</sub> ↑</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
             <tbody>
-              <tr><th scope="row">π0.5</th><td>Stack, no target</td><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
-              <tr><th scope="row">π0.5</th><td>Stack, target</td><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
-              <tr><th scope="row">G0.5</th><td>Stack, no target</td><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
-              <tr><th scope="row">G0.5</th><td>Stack, target</td><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
-              <tr><th scope="row">Cosmos Nano</th><td>Stack, no target</td><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
-              <tr><th scope="row">Cosmos Nano</th><td>Stack, target</td><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
-              <tr><th scope="row">Cosmos Edge</th><td>Stack, no target</td><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
-              <tr><th scope="row">Cosmos Edge</th><td>Stack, target</td><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
+              <tr><th scope="rowgroup" rowspan="2">π0.5</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" rowspan="2">G0.5</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" rowspan="2">Cosmos Nano</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" rowspan="2">Cosmos Edge</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
             </tbody>
           </table>
         </div>
 
-        <h3 class="title is-4">Failure analysis</h3>
-        <p>Qualitative analysis identifies recurring failures involving role coordination, role allocation, shared-workspace coordination, and waiting.</p>
-        <figure class="paper-figure failure-figure">
-          <a class="image" href="static/images/peervla/failure_modes_tight.png" target="_blank" rel="noopener" aria-label="Open examples of observed failure modes at full size"><img src="static/images/peervla/failure_modes_tight.png" alt="Four examples show agents reaching for their partner's cube, competing for the same cube, obstructing a receiver's grasp, and reaching before a transfer begins." loading="lazy"></a>
-          <figcaption>Representative failures from the paper: role coordination, role allocation, shared-workspace coordination, and waiting.</figcaption>
-        </figure>
+        <h3 class="title is-4" id="failure-analysis">Failure analysis</h3>
+        <p>To complement the quantitative results, we analyzed videos from the collaborative trials and identified four recurring failure modes associated with collaborative skills. We categorize each failure according to the coordination skill that the agents fail to perform.</p>
+        <div class="columns is-multiline is-variable is-4 mt-4">
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-a" role="img" aria-label="Both robots reach for their partner's cube during stacking without a target."></div>
+            <h4 class="title is-5 mt-4 mb-2">Role coordination</h4>
+            <p>Agents often fail to execute subtasks that are their own responsibility and instead attempt subtasks that are their partner's responsibility. The no-target stacking example shows both agents reaching for the partner's out-of-reach cube rather than acting on the cube within their own reach.</p>
+          </article>
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-b" role="img" aria-label="Both robots reach for the same cube in target-region stacking."></div>
+            <h4 class="title is-5 mt-4 mb-2">Role allocation</h4>
+            <p>When either agent could perform a subtask, both often select it simultaneously. The target-region stacking example shows both agents reaching for the same cube, obstructing one another, and repeatedly pushing each other aside instead of establishing exclusive roles.</p>
+          </article>
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-c" role="img" aria-label="The passing robot remains in the receiver's path during transfer to the bin."></div>
+            <h4 class="title is-5 mt-4 mb-2">Shared-workspace coordination</h4>
+            <p>Agents frequently fail to avoid obstruction and interference in the shared space. In the transfer-to-bin example, the passing agent places the cube within the receiving agent's reach but does not move away, preventing the receiver from grasping it. Interference is also common. In a three-robot sort task, two agents transporting cubes along intersecting trajectories failed to coordinate actions safely and instead collided, causing a cube to be dropped.</p>
+          </article>
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-d" role="img" aria-label="The receiving robot reaches for the cube before the transfer begins."></div>
+            <h4 class="title is-5 mt-4 mb-2">Waiting</h4>
+            <p>Agents also act before their partners complete prerequisite actions rather than waiting. The transfer-to-bin example shows a trial in which the receiving agent reaches for the cube before the passing agent initiates the transfer, obstructing the handoff. In another trial, the passing agent pulls the cube back after the receiver has grasped it, even though its own role is complete. These behaviors suggest that current VLAs do not reliably represent when to remain inactive while waiting for a partner.</p>
+          </article>
+        </div>
+        <p class="is-size-7"><a class="has-text-link" href="static/images/peervla/failure_modes.png" target="_blank" rel="noopener">View the full failure-example figure</a></p>
 
         <h3 class="title is-4">Heterogeneous-policy teams</h3>
         <p>We also evaluate two teams with heterogeneous policy pairings on the collaborative manipulation tasks. Cosmos Nano + π0.5 achieves a task-averaged SR of 11.25% (9/84 successes), compared with 3.75% (3/84) for π0.5 + Cosmos Edge.</p>

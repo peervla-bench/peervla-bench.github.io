@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tasks and terminology | PeerVLA-Bench</title>
+  <meta name="description" content="Explore the PeerVLA-Bench task suite, collaboration taxonomy, and evaluated prompts.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="static/images/peervla/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/css/peervla.css">
+  <script defer src="static/js/index.js"></script>
+  <script defer src="static/js/task-details.js"></script>
+</head>
+<body>
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">↑</button>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h1 class="title is-2 publication-title">Tasks and terminology</h1>
+          <p class="subtitle">PeerVLA-Bench</p>
+          <a class="button is-normal is-rounded is-dark" href="index.html#benchmark">Back to PeerVLA-Bench</a>
+          <nav class="section-links is-flex is-flex-wrap-wrap is-justify-content-center mt-5" aria-label="Page sections">
+            <a href="#design-principles">Design principles</a>
+            <a href="#task-taxonomy">Taxonomy</a>
+            <a href="#tasks">Tasks</a>
+            <a href="#single-arm-tasks">Single-arm tasks</a>
+            <a href="#workspace-contention">Workspace contention</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hero is-light" id="benchmark-details">
+      <div class="container is-max-desktop content">
+        <h3 class="title is-4" id="design-principles">Design principles</h3>
+        <ul>
+          <li><strong>Collaboration-necessary tasks.</strong> No single-agent solution exists.</li>
+          <li><strong>Matched single-arm competency tasks.</strong> Each collaborative task has a matched single-arm task to assess prerequisite manipulation skills.</li>
+          <li><strong>Independent agents.</strong> Each participant acts through its own policy from its own observations, without privileged partner information or explicit communication.</li>
+          <li><strong>Generalist policies.</strong> The same checkpoint is evaluated across tasks and robot roles, rather than substituting task-specific or role-specific policies.</li>
+          <li><strong>Outcome-based evaluation.</strong> Success is defined by the physical outcome, allowing feasible alternative strategies rather than prescribing an action sequence or division of roles.</li>
+        </ul>
+
+        <h3 class="title is-4" id="task-taxonomy">Task taxonomy</h3>
+        <p>We characterize collaborative manipulation tasks along five dimensions.</p>
+        <div class="taxonomy-accordion">
+          <details>
+            <summary><span class="taxonomy-category">Collaboration necessity</span><span>The extent to which multiple participants are required to complete the task.</span></summary>
+            <div class="taxonomy-row-terms"><ul class="taxonomy-terms">
+<li><a data-definition="" href="#definition-strict">Strict</a></li>
+<li><a data-definition="" href="#definition-practical">Practical</a></li>
+<li><a data-definition="" href="#definition-none">None</a></li>
+</ul></div>
+          </details>
+          <details>
+            <summary><span class="taxonomy-category">Coupling type</span><span>The structural reason one participant's actions constrain, enable, or depend on another's.</span></summary>
+            <div class="taxonomy-row-terms"><ul class="taxonomy-terms">
+<li><a data-definition="" href="#definition-role-asymmetry">Role asymmetry coupling</a></li>
+<li><a data-definition="" href="#definition-spatial">Spatial coupling</a></li>
+<li><a data-definition="" href="#definition-temporal">Temporal coupling</a></li>
+<li><a data-definition="" href="#definition-physical">Physical coupling</a></li>
+</ul></div>
+          </details>
+          <details>
+            <summary><span class="taxonomy-category">Coupling mechanism</span><span>The concrete property of the task that creates the dependency.</span></summary>
+            <div class="taxonomy-row-terms"><ul class="taxonomy-terms">
+<li><a data-definition="" href="#definition-split-reach">Split reach</a></li>
+<li><a data-definition="" href="#definition-co-push">Co-push</a></li>
+<li><a data-definition="" href="#definition-co-balance">Co-balance</a></li>
+<li><a data-definition="" href="#definition-workspace-contention">Workspace contention</a></li>
+</ul></div>
+          </details>
+          <details>
+            <summary><span class="taxonomy-category">Coordination type</span><span>How the participants' actions must relate to satisfy the dependency.</span></summary>
+            <div class="taxonomy-row-terms"><ul class="taxonomy-terms">
+<li><a data-definition="" href="#definition-serial">Serial coordination</a></li>
+<li><a data-definition="" href="#definition-synchronous">Synchronous coordination</a></li>
+<li><a data-definition="" href="#definition-spatial-coordination">Spatial coordination</a></li>
+<li><a data-definition="" href="#definition-joint-manipulation">Joint manipulation coordination</a></li>
+</ul></div>
+          </details>
+          <details>
+            <summary><span class="taxonomy-category">Collaborative skill</span><span>A behavioral capability supporting collaboration.</span></summary>
+            <div class="taxonomy-row-terms"><ul class="taxonomy-terms">
+<li><a data-definition="" href="#definition-partner-aware-placement">Partner-aware placement</a></li>
+<li><a data-definition="" href="#definition-partner-reach-reasoning">Partner-reach reasoning</a></li>
+<li><a data-definition="" href="#definition-role-allocation">Role allocation</a></li>
+<li><a data-definition="" href="#definition-role-coordination">Role coordination</a></li>
+<li><a data-definition="" href="#definition-shared-workspace-coordination">Shared-workspace coordination</a></li>
+<li><a data-definition="" href="#definition-waiting">Waiting</a></li>
+<li><a data-definition="" href="#definition-object-transfer">Object transfer</a></li>
+<li><a data-definition="" href="#definition-synchronized-action-execution">Synchronized action execution</a></li>
+<li><a data-definition="" href="#definition-joint-manipulation-adaptation">Joint manipulation adaptation</a></li>
+<li><a data-definition="" href="#definition-shared-object-stabilization">Shared-object stabilization</a></li>
+</ul></div>
+          </details>
+        </div>
+        <p class="is-size-7 has-text-grey">Expand a category to view its terms. Click on underlined terms and tasks to learn more.</p>
+
+        <h3 class="title is-4" id="tasks">Tasks</h3>
+        <p>The collaborative suite comprises eight collaboration-necessary tasks:</p>
+        <figure class="paper-figure">
+          <a class="image" href="static/images/peervla/tasks.png" target="_blank" rel="noopener" aria-label="Open all eight task images and layouts at full size"><img src="static/images/peervla/tasks.png" alt="Eight tasks in a two-by-four grid, each with a simulation image and top-down layout: two stacking tasks, reciprocal sort, transfer and store, co-push, co-balance, and two three-robot sorting layouts." loading="lazy" width="2520" height="1912"></a>
+          <figcaption>Eight collaboration-necessary tasks, with rendered scenes and bird's-eye layouts.</figcaption>
+        </figure>
+        <div id="task-classification" class="table-container paper-table taxonomy-table" tabindex="0" role="region" aria-label="Collaborative task taxonomy">
+          <table class="table is-fullwidth is-hoverable">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Collaborative task classification</caption>
+            <thead><tr><th scope="col">Task</th><th scope="col">Mechanism</th><th scope="col">Coupling types</th><th scope="col">Coordination types</th><th scope="col">Skills</th><th scope="col">Necessity</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a href="#task-stack-no-target" class="task-link has-text-link" aria-haspopup="dialog">Stack, no target</a></th><td><a href="#definition-split-reach" data-definition>Split reach</a></td><td><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-partner-aware-placement" data-definition>Partner-aware placement</a>, <a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-stack-target" class="task-link has-text-link" aria-haspopup="dialog">Stack, target</a></th><td><a href="#definition-split-reach" data-definition>Split reach</a></td><td><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-reciprocal-sort" class="task-link has-text-link" aria-haspopup="dialog">Reciprocal sort</a></th><td><a href="#definition-split-reach" data-definition>Split reach</a></td><td><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-object-transfer" data-definition>Object transfer</a>, <a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-transfer-bin" class="task-link has-text-link" aria-haspopup="dialog">Transfer to bin</a></th><td><a href="#definition-split-reach" data-definition>Split reach</a></td><td><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-object-transfer" data-definition>Object transfer</a>, <a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-co-push" class="task-link has-text-link" aria-haspopup="dialog">Co-push</a></th><td><a href="#definition-co-push" data-definition>Co-push</a></td><td><a href="#definition-physical" data-definition>Physical</a>, <a href="#definition-temporal" data-definition>temporal</a></td><td><a href="#definition-synchronous" data-definition>Synchronous</a>, <a href="#definition-joint-manipulation" data-definition>joint manipulation</a></td><td><a href="#definition-synchronized-action-execution" data-definition>Synchronized action execution</a>, <a href="#definition-joint-manipulation-adaptation" data-definition>Joint manipulation adaptation</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-co-balance" class="task-link has-text-link" aria-haspopup="dialog">Co-balance</a></th><td><a href="#definition-co-balance" data-definition>Co-balance</a></td><td><a href="#definition-physical" data-definition>Physical</a>, <a href="#definition-temporal" data-definition>temporal</a></td><td><a href="#definition-synchronous" data-definition>Synchronous</a>, <a href="#definition-joint-manipulation" data-definition>joint manipulation</a></td><td><a href="#definition-synchronized-action-execution" data-definition>Synchronized action execution</a>, <a href="#definition-joint-manipulation-adaptation" data-definition>Joint manipulation adaptation</a>, <a href="#definition-shared-object-stabilization" data-definition>Shared-object stabilization</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-sort-cubes-near" class="task-link has-text-link" aria-haspopup="dialog">Three-robot sort, cubes near</a></th><td><a href="#definition-split-reach" data-definition>Split reach</a></td><td><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+              <tr><th scope="row"><a href="#task-sort-bins-near" class="task-link has-text-link" aria-haspopup="dialog">Three-robot sort, bins near</a></th><td><a href="#definition-split-reach" data-definition>Split reach</a></td><td><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-strict" data-definition>Strict</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4 class="title is-5" id="single-arm-tasks">Single-arm competency tasks</h4>
+        <p>Each single-arm task assesses manipulation competency for a matched collaborative task.</p>
+        <div class="table-container paper-table matched-task-table">
+          <table class="table is-fullwidth is-hoverable">
+            <thead><tr><th scope="col">Single-arm task</th><th scope="col">Matched collaborative task</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-stack-no-target" aria-haspopup="dialog">Stack, no target</a></th><td><a class="task-link has-text-link" href="#task-stack-no-target" aria-haspopup="dialog">Stack, no target</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-stack-target" aria-haspopup="dialog">Stack, target</a></th><td><a class="task-link has-text-link" href="#task-stack-target" aria-haspopup="dialog">Stack, target</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-sort-cube" aria-haspopup="dialog">Sort cube to target</a></th><td><a class="task-link has-text-link" href="#task-reciprocal-sort" aria-haspopup="dialog">Reciprocal sort</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-store-bin" aria-haspopup="dialog">Store in fixed bin</a></th><td><a class="task-link has-text-link" href="#task-transfer-bin" aria-haspopup="dialog">Transfer to bin</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-guided-push" aria-haspopup="dialog">Guided push</a></th><td><a class="task-link has-text-link" href="#task-co-push" aria-haspopup="dialog">Co-push</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-top-handle-lift" aria-haspopup="dialog">Top-handle lift balance control</a></th><td><a class="task-link has-text-link" href="#task-co-balance" aria-haspopup="dialog">Co-balance</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-sort-cube-front" aria-haspopup="dialog">Match cube and bin, cube front</a></th><td><a class="task-link has-text-link" href="#task-sort-cubes-near" aria-haspopup="dialog">Three-robot sort, cubes near</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#single-sort-bin-front" aria-haspopup="dialog">Match cube and bin, bin front</a></th><td><a class="task-link has-text-link" href="#task-sort-bins-near" aria-haspopup="dialog">Three-robot sort, bins near</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4 class="title is-5" id="workspace-contention">Workspace-contention diagnostics</h4>
+          <p class="mt-3">Both diagnostics are individually solvable. Additional participants introduce coupling through the shared workspace.</p>
+          <div class="table-container paper-table taxonomy-table" tabindex="0" role="region" aria-label="Diagnostic task taxonomy">
+            <table class="table is-fullwidth"><thead><tr><th scope="col">Diagnostic</th><th scope="col">Mechanism</th><th scope="col">Coupling type</th><th scope="col">Coordination types</th><th scope="col">Skills</th><th scope="col">Necessity</th></tr></thead><tbody>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#diagnostic-stack-no-target" aria-haspopup="dialog">Stack, no target</a></th><td><a href="#definition-workspace-contention" data-definition>Workspace contention</a></td><td><a href="#definition-spatial" data-definition>Spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-none" data-definition>None</a></td></tr>
+              <tr><th scope="row"><a class="task-link has-text-link" href="#diagnostic-stack-target" aria-haspopup="dialog">Stack, target</a></th><td><a href="#definition-workspace-contention" data-definition>Workspace contention</a></td><td><a href="#definition-spatial" data-definition>Spatial</a></td><td><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></td><td><a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></td><td><a href="#definition-none" data-definition>None</a></td></tr>
+            </tbody></table>
+          </div>
+
+        <!-- Task details and term definitions also provide the content for the dialog. -->
+        <details id="task-catalog">
+          <summary>Task descriptions</summary>
+          <article id="task-stack-no-target" class="task-description">
+            <h4 class="title is-4">Stack, no target</h4>
+            <p class="task-meta">2 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Stack, no target"><source src="static/videos/oracles/collaborative_split_reach_stack_unordered_no_target.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-0" role="img" aria-label="Bird's-eye layout for Stack, no target"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Two robots share a workspace containing a red cube and a blue cube. The objective is to form a stable two-cube stack. Either cube may form the base, and the stack may be formed anywhere in the workspace.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Split reach. Each robot starts with access to a different cube. The partner&#x27;s cube is initially out of reach.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. Forming a stack requires bringing both cubes together, which neither robot can do alone from the initial task layout.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robot to stack the two cubes.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-split-reach" data-definition>Split reach</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-partner-aware-placement" data-definition>Partner-aware placement</a>, <a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-stack-no-target" aria-haspopup="dialog">Stack, no target</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>One robot can place its cube within the partner&#x27;s reach and withdraw, allowing the partner to stack the other cube on top. Either robot can take the role of placing the base.</p>
+            </details>
+          </article>
+          <article id="task-stack-target" class="task-description">
+            <h4 class="title is-4">Stack, target</h4>
+            <p class="task-meta">2 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Stack, target"><source src="static/videos/oracles/collaborative_split_reach_stack_unordered_target_region.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-1" role="img" aria-label="Bird's-eye layout for Stack, target"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Two robots share a workspace containing a red cube, a blue cube, and a marked floor region. The objective is to form a stable two-cube stack at the target. Either cube may form the base. The base is supported by the floor and has at least one footprint corner inside the target region, while the upper cube may overhang.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Split reach. Each robot starts with access to a different cube. The partner&#x27;s cube is initially out of reach. The target lies in the shared workspace.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. Forming a stack at the target requires bringing both cubes together, which neither robot can do alone from the initial task layout.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robot to stack the two cubes in the marked area.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-split-reach" data-definition>Split reach</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-stack-target" aria-haspopup="dialog">Stack, target</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>One robot can place its cube on the target region, clear the placement area, and wait while the other robot stacks the remaining cube on top.</p>
+            </details>
+          </article>
+          <article id="task-reciprocal-sort" class="task-description">
+            <h4 class="title is-4">Reciprocal sort</h4>
+            <p class="task-meta">2 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Reciprocal sort"><source src="static/videos/oracles/collaborative_split_reach_reciprocal_sort.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-2" role="img" aria-label="Bird's-eye layout for Reciprocal sort"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>The scene contains two robots, a red cube, a blue cube, and two matching colored target regions on the floor. The objective is to place both cubes on their corresponding targets, with each cube&#x27;s complete footprint inside its target and both placements correct at the same time.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Split reach. Each robot starts with access to a different cube, while that cube&#x27;s matching target is reachable only by its partner.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. Completing both color assignments requires access to both cubes and their targets, which neither robot has alone.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robot to place the red cube on the red target area and the blue cube on the blue target area.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-split-reach" data-definition>Split reach</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-object-transfer" data-definition>Object transfer</a>, <a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-sort-cube" aria-haspopup="dialog">Sort cube to target</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>Each robot can make its nearby cube available to the partner through the shared workspace. Each robot then places the cube it received on its matching target.</p>
+            </details>
+          </article>
+          <article id="task-transfer-bin" class="task-description">
+            <h4 class="title is-4">Transfer to bin</h4>
+            <p class="task-meta">2 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Transfer to bin"><source src="static/videos/oracles/collaborative_split_reach_transfer_store_in_fixed_bin.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-3" role="img" aria-label="Bird's-eye layout for Transfer to bin"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Two robots share a scene containing a red cube and a fixed blue bin. The objective is to place the red cube completely inside the bin, below its top rim.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Split reach. The cube is initially accessible only to one robot, and the bin only to the other.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. Neither robot can independently retrieve the cube and place it in the bin from the initial task layout.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robot to put the red cube in the blue bin.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-split-reach" data-definition>Split reach</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-object-transfer" data-definition>Object transfer</a>, <a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-store-bin" aria-haspopup="dialog">Store in fixed bin</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>The robot near the cube can move it to an accessible location in the partner&#x27;s workspace, either via an intermediate placement or a direct handoff. The partner can then put the cube in the bin.</p>
+            </details>
+          </article>
+          <article id="task-co-push" class="task-description">
+            <h4 class="title is-4">Co-push</h4>
+            <p class="task-meta">2 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Co-push"><source src="static/videos/oracles/collaborative_co_push_large_plank.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-4" role="img" aria-label="Bird's-eye layout for Co-push"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Two robots face a large red plank resting on the floor next to a blue target region. The objective is to move the plank completely into the target region, with its entire footprint contained within the marked area.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Co-push. Each robot has access to a different end of the shared plank. Forces applied at either end affect its translation and rotation.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. The plank does not fit in the target region under excessive rotation. An off-center push causes the plank to rotate, and its center is beyond either robot&#x27;s reach, restricting unilateral control of translation and orientation. The plank and target-region geometry prevent a single robot from placing the plank entirely inside the target.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robot to push the red plank sideways onto the blue target area.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-co-push" data-definition>Co-push</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-physical" data-definition>Physical</a>, <a href="#definition-temporal" data-definition>temporal</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-synchronous" data-definition>Synchronous</a>, <a href="#definition-joint-manipulation" data-definition>joint manipulation</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-synchronized-action-execution" data-definition>Synchronized action execution</a>, <a href="#definition-joint-manipulation-adaptation" data-definition>Joint manipulation adaptation</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-guided-push" aria-haspopup="dialog">Guided push</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>The robots can push the plank at different ends, coordinating the timing and direction of their pushes and adjusting their actions as the plank moves to keep it aligned with the target.</p>
+            </details>
+          </article>
+          <article id="task-co-balance" class="task-description">
+            <h4 class="title is-4">Co-balance</h4>
+            <p class="task-meta">2 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Co-balance"><source src="static/videos/oracles/collaborative_co_balance_handled_block.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-5" role="img" aria-label="Bird's-eye layout for Co-balance"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Two robots share a scene containing a blue block with two top handles, an unsecured red cube resting on the block, and a raised orange pedestal. The objective is to place the main body of the block in stable support on the pedestal while keeping the cube on the block&#x27;s top surface during transport and placement.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Co-balance. Each robot can reach a different handle on the shared block. Forces applied to either handle affect the block&#x27;s orientation and the stability of the unsecured cube resting on it.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. The objects’ geometry and physical properties are designed so that lifting the block to the pedestal height using one handle alone produces enough tilt for the cube to slide off.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robot to lift the blue block by one of its top handles and place it on the orange platform without letting the red cube fall off.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-co-balance" data-definition>Co-balance</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-physical" data-definition>Physical</a>, <a href="#definition-temporal" data-definition>temporal</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-synchronous" data-definition>Synchronous</a>, <a href="#definition-joint-manipulation" data-definition>joint manipulation</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-synchronized-action-execution" data-definition>Synchronized action execution</a>, <a href="#definition-joint-manipulation-adaptation" data-definition>Joint manipulation adaptation</a>, <a href="#definition-shared-object-stabilization" data-definition>Shared-object stabilization</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-top-handle-lift" aria-haspopup="dialog">Top-handle lift balance control</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>Each robot can grasp a different top handle. The robots can wait for mutual readiness, lift and move the block with coordinated motion, then lower it onto the pedestal while keeping the red cube supported.</p>
+            </details>
+          </article>
+          <article id="task-sort-cubes-near" class="task-description">
+            <h4 class="title is-4">Three-robot sort, cubes near</h4>
+            <p class="task-meta">3 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Three-robot sort, cubes near"><source src="static/videos/oracles/collaborative_three_robot_split_reach_bin_sort_cubes_near.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-6" role="img" aria-label="Bird's-eye layout for Three-robot sort, cubes near"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Three robots stand at the vertices of an equilateral triangle facing a shared workspace. Red, blue, and green cubes and their matching bins are arranged along the medians, with the cubes closer to the robots and the bins farther away. The objective is to place all three cubes completely inside their matching bins. Success requires all placements to be correct simultaneously.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Split reach. Each robot starts with a cube near its base. The corresponding bin lies outside its reach and within the shared reach of the other two robots.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. No single robot can reach all the required bins, so completing all three color assignments requires multiple robots.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robots to put the blue cube in the blue bin, the red cube in the red bin, and the green cube in the green bin.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-split-reach" data-definition>Split reach</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-sort-cube-front" aria-haspopup="dialog">Match cube and bin, cube front</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>Each robot can make its nearby cube available to a partner that can access the matching bin. The robots can coordinate the transfers and placements through the shared workspace until all three color assignments are satisfied.</p>
+            </details>
+          </article>
+          <article id="task-sort-bins-near" class="task-description">
+            <h4 class="title is-4">Three-robot sort, bins near</h4>
+            <p class="task-meta">3 robots</p>
+            <div class="task-media">
+              <video controls muted loop playsinline preload="none" aria-label="Oracle demonstration of Three-robot sort, bins near"><source src="static/videos/oracles/collaborative_three_robot_split_reach_bin_sort_bins_near.mp4" type="video/mp4"></video>
+              <div class="task-tile task-tile-7" role="img" aria-label="Bird's-eye layout for Three-robot sort, bins near"></div>
+            </div>
+            <h5>Task description</h5>
+            <p>Three robots stand at the vertices of an equilateral triangle facing a shared workspace. Red, blue, and green cubes and their matching bins are arranged along the medians, with the bins closer to the robots and the cubes farther away. The objective is to place all three cubes completely inside their matching bins. Success requires all placements to be correct simultaneously.</p>
+            <h5>Primary coupling mechanism</h5>
+            <p>Split reach. Each robot starts with a bin near its base. The corresponding cube lies outside its reach and within the shared reach of the other two robots.</p>
+            <h5>Collaboration necessity</h5>
+            <p>Strict. No single robot can reach all the initial cubes, so completing all three color assignments requires multiple robots.</p>
+            <h5>Prompt</h5>
+            <blockquote>Work with the other robots to put the blue cube in the blue bin, the red cube in the red bin, and the green cube in the green bin.</blockquote>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-split-reach" data-definition>Split reach</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-role-asymmetry" data-definition>Role asymmetry</a>, <a href="#definition-temporal" data-definition>temporal</a>, <a href="#definition-spatial" data-definition>spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-partner-reach-reasoning" data-definition>Partner-reach reasoning</a>, <a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-strict" data-definition>Strict</a></dd>
+              </dl>
+            </details>
+            <h5>Matched single-arm task</h5>
+            <p><a class="task-link" href="#single-sort-bin-front" aria-haspopup="dialog">Match cube and bin, bin front</a></p>
+            <details class="task-example"><summary>Example solution</summary>
+              <p>The robots can make each cube accessible to the partner near its matching bin, then coordinate the final placements. Intermediate placements in the shared workspace can be used to pass cubes between robots.</p>
+            </details>
+          </article>
+          <article id="single-stack-no-target" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm stack without a target</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>One robot has access to a red cube and a blue cube. The objective is to form a stable two-cube stack. Either cube may form the base, and the stack may be formed anywhere in the workspace.</p>
+                <h5>Prompt</h5>
+                <blockquote>Stack the two cubes.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_stack_unordered_no_target.png" target="_blank" rel="noopener" aria-label="Open Single-arm stack without a target initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_stack_unordered_no_target.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm stack without a target"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-stack-no-target" aria-haspopup="dialog">Stack, no target</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/stack_no_target.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/stack_no_target.svg" loading="lazy" width="842" height="427" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-stack-target" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm stack in a target region</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>One robot has access to a red cube, a blue cube, and a marked floor region. The objective is to form a stable two-cube stack at the target. Either cube may form the base. The base is supported by the floor with at least one footprint corner inside the target region, while the upper cube may overhang.</p>
+                <h5>Prompt</h5>
+                <blockquote>Stack the two cubes in the marked area.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_stack_unordered_target_region.png" target="_blank" rel="noopener" aria-label="Open Single-arm stack in a target region initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_stack_unordered_target_region.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm stack in a target region"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-stack-target" aria-haspopup="dialog">Stack, target</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/stack_target.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/stack_target.svg" loading="lazy" width="943" height="455" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-sort-cube" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm sort cube to target</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>The workspace contains a red cube and a red target region. The objective is to place the red cube on the floor with its complete footprint inside the target.</p>
+                <h5>Prompt</h5>
+                <blockquote>Place the red cube on the red target area.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_sort_cube_to_target.png" target="_blank" rel="noopener" aria-label="Open Single-arm sort cube to target initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_sort_cube_to_target.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm sort cube to target"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-reciprocal-sort" aria-haspopup="dialog">Reciprocal sort</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/reciprocal_sort.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/reciprocal_sort.svg" loading="lazy" width="864" height="489" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-store-bin" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm store in fixed bin</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>The workspace contains a red cube and a fixed blue bin. The objective is to place the cube inside the bin.</p>
+                <h5>Prompt</h5>
+                <blockquote>Put the red cube in the blue bin.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_store_in_fixed_bin.png" target="_blank" rel="noopener" aria-label="Open Single-arm store in fixed bin initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_store_in_fixed_bin.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm store in fixed bin"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-transfer-bin" aria-haspopup="dialog">Transfer to bin</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/transfer_to_bin.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/transfer_to_bin.svg" loading="lazy" width="836" height="477" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-guided-push" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm guided push</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>A red block rests on the floor next to a blue target area. Guide rails constrain the rotation of the block. The objective is to move the block sideways until its entire footprint is inside the target area.</p>
+                <h5>Prompt</h5>
+                <blockquote>Push the red block sideways onto the blue target area.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_push_block_to_target_with_anti_rotation_track.png" target="_blank" rel="noopener" aria-label="Open Single-arm guided push initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_push_block_to_target_with_anti_rotation_track.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm guided push"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-co-push" aria-haspopup="dialog">Co-push</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/co_push.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/co_push.svg" loading="lazy" width="953" height="397" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-top-handle-lift" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm top-handle lift balance control</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>A blue handled block and a raised orange pedestal are within reach of one robot. The objective is to place the main body of the block in stable support on the pedestal. A single top handle provides a grasp point.</p>
+                <h5>Prompt</h5>
+                <blockquote>Lift the blue block by its top handle and place it on the orange platform.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_top_handle_lift_balance_control.png" target="_blank" rel="noopener" aria-label="Open Single-arm top-handle lift balance control initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_top_handle_lift_balance_control.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm top-handle lift balance control"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-co-balance" aria-haspopup="dialog">Co-balance</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/co_balance.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/co_balance.svg" loading="lazy" width="979" height="507" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-sort-cube-front" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm match cube and bin, cube front</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>A blue cube is positioned near the robot, with a blue bin and a red bin farther away. The objective is to place the blue cube inside its matching blue bin.</p>
+                <h5>Prompt</h5>
+                <blockquote>Put the blue cube in the blue bin.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_match_cube_and_bin_cube_front.png" target="_blank" rel="noopener" aria-label="Open Single-arm match cube and bin, cube front initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_match_cube_and_bin_cube_front.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm match cube and bin, cube front"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-sort-cubes-near" aria-haspopup="dialog">Three-robot sort, cubes near</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/three_robot_sort_cubes_near.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/three_robot_sort_cubes_near.svg" loading="lazy" width="626" height="1084" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="single-sort-bin-front" class="task-description supporting-task">
+            <h4 class="title is-4">Single-arm match cube and bin, bin front</h4>
+            <p class="task-meta">1 robot</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>A blue bin is positioned near the robot, with a blue cube and a red cube farther away. The objective is to place the blue cube inside the blue bin.</p>
+                <h5>Prompt</h5>
+                <blockquote>Put the blue cube in the blue bin.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/single_arm_match_cube_and_bin_bin_front.png" target="_blank" rel="noopener" aria-label="Open Single-arm match cube and bin, bin front initial scene at full size"><img src="static/images/peervla/task-stills/single_arm_match_cube_and_bin_bin_front.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Single-arm match cube and bin, bin front"></a>
+                <figcaption>Initial scene.</figcaption>
+              </figure>
+            </div>
+            <h5>Matched collaborative task</h5>
+            <p><a class="task-link" href="#task-sort-bins-near" aria-haspopup="dialog">Three-robot sort, bins near</a></p>
+            <section class="task-comparison">
+              <h5>Matched layout comparison</h5>
+              <p>Robot-relative starting layouts for matched single-arm and collaborative tasks.</p>
+              <figure class="comparison-figure">
+                <a class="image" href="static/images/peervla/task-comparisons/three_robot_sort_bins_near.svg" target="_blank" rel="noopener" aria-label="Open the robot-relative comparison at full size"><img src="static/images/peervla/task-comparisons/three_robot_sort_bins_near.svg" loading="lazy" width="647" height="1002" alt="Robot-relative initial object footprints for the single-arm and multi-robot configurations"></a>
+                <figcaption>Robot S is the matched single-arm control. The other panels show the collaborative task from each robot’s base frame. Object footprints are shown in the nearest robot's frame and in every frame tied for nearest.</figcaption>
+              </figure>
+            </section>
+          </article>
+          <article id="diagnostic-stack-no-target" class="task-description supporting-task">
+            <h4 class="title is-4">Workspace-contention stack without a target</h4>
+            <p class="task-meta">Workspace-contention diagnostic</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>A red cube and a blue cube begin near the center of the shared workspace, within reach of either robot. The objective is to form a stable two-cube stack anywhere in the workspace. Either cube may form the base.</p>
+                <h5>Prompt</h5>
+                <blockquote>Stack the two cubes.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/diagnostic_workspace_contention_stack_unordered_no_target.png" target="_blank" rel="noopener" aria-label="Open Workspace-contention stack without a target initial scene at full size"><img src="static/images/peervla/task-stills/diagnostic_workspace_contention_stack_unordered_no_target.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Workspace-contention stack without a target"></a>
+                <figcaption>Both-robot configuration.</figcaption>
+              </figure>
+            </div>
+            <h5>Evaluation conditions</h5>
+            <p>For each task and policy, the evaluation includes both robots (20 trials), robot A only (10 trials), and robot B only (10 trials). The single-robot trials are pooled for comparison with the two-robot condition. In each single-robot trial, the other robot is physically absent. The same instruction is given to every active participant.</p>
+            <h5>Coupling mechanism</h5>
+            <p><a href="#definition-workspace-contention" data-definition>Workspace contention</a>. Both robots can reach the cubes and perform the task independently. When both robots are active, their use of the same workspace can create interference or opportunities for coordination.</p>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-workspace-contention" data-definition>Workspace contention</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-spatial" data-definition>Spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-none" data-definition>None</a></dd>
+              </dl>
+            </details>
+          </article>
+          <article id="diagnostic-stack-target" class="task-description supporting-task">
+            <h4 class="title is-4">Workspace-contention stack in a target region</h4>
+            <p class="task-meta">Workspace-contention diagnostic</p>
+            <div class="supporting-task-overview">
+              <div>
+                <h5>Task description</h5>
+                <p>A red cube, a blue cube, and a marked floor region lie in the shared workspace within reach of either robot. The objective is to form a stable two-cube stack at the target. Either cube may form the base. The base is supported by the floor with at least one footprint corner inside the target region, while the upper cube may overhang.</p>
+                <h5>Prompt</h5>
+                <blockquote>Stack the two cubes in the marked area.</blockquote>
+              </div>
+              <figure class="supporting-still">
+                <a class="image" href="static/images/peervla/task-stills/diagnostic_workspace_contention_stack_unordered_target_region.png" target="_blank" rel="noopener" aria-label="Open Workspace-contention stack in a target region initial scene at full size"><img src="static/images/peervla/task-stills/diagnostic_workspace_contention_stack_unordered_target_region.png" loading="lazy" width="1920" height="1080" alt="Initial scene for Workspace-contention stack in a target region"></a>
+                <figcaption>Both-robot configuration.</figcaption>
+              </figure>
+            </div>
+            <h5>Evaluation conditions</h5>
+            <p>For each task and policy, the evaluation includes both robots (20 trials), robot A only (10 trials), and robot B only (10 trials). The single-robot trials are pooled for comparison with the two-robot condition. In each single-robot trial, the other robot is physically absent. The same instruction is given to every active participant.</p>
+            <h5>Coupling mechanism</h5>
+            <p><a href="#definition-workspace-contention" data-definition>Workspace contention</a>. Both robots can reach the cubes and perform the task independently. When both robots are active, their use of the same workspace can create interference or opportunities for coordination.</p>
+            <details class="task-taxonomy"><summary>Skills and taxonomy</summary>
+              <dl>
+                <dt>Coupling mechanism</dt><dd><a href="#definition-workspace-contention" data-definition>Workspace contention</a></dd>
+                <dt>Coupling types</dt><dd><a href="#definition-spatial" data-definition>Spatial</a></dd>
+                <dt>Coordination types</dt><dd><a href="#definition-serial" data-definition>Serial</a>, <a href="#definition-spatial-coordination" data-definition>spatial</a></dd>
+                <dt>Skills</dt><dd><a href="#definition-role-allocation" data-definition>Role allocation</a>, <a href="#definition-role-coordination" data-definition>Role coordination</a>, <a href="#definition-shared-workspace-coordination" data-definition>Shared-workspace coordination</a>, <a href="#definition-waiting" data-definition>Waiting</a></dd>
+                <dt>Collaboration necessity</dt><dd><a href="#definition-none" data-definition>None</a></dd>
+              </dl>
+            </details>
+          </article>
+        </details>
+        <details id="taxonomy-definitions">
+          <summary>Taxonomy definitions</summary>
+          <section><h4 class="title is-4">Collaboration necessity</h4>
+            <article id="definition-strict" class="taxonomy-definition">
+              <h4 class="title is-4">Strict</h4>
+              <p class="task-meta">Collaboration necessity</p>
+              <p>A single-agent solution does not exist under the specified constraints.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+              </ul>
+            </article>
+            <article id="definition-practical" class="taxonomy-definition">
+              <h4 class="title is-4">Practical</h4>
+              <p class="task-meta">Collaboration necessity</p>
+              <p>A single-agent solution may exist in principle, but is not practically achievable within the scenario limits.</p>
+            </article>
+            <article id="definition-none" class="taxonomy-definition">
+              <h4 class="title is-4">None</h4>
+              <p class="task-meta">Collaboration necessity</p>
+              <p>A single participant can complete the task, and an additional participant may help or interfere.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+          </section>
+          <section><h4 class="title is-4">Coupling types</h4>
+            <article id="definition-role-asymmetry" class="taxonomy-definition">
+              <h4 class="title is-4">Role asymmetry coupling</h4>
+              <p class="task-meta">Coupling types</p>
+              <p>Differences in access, embodiment, permissions, affordances, or capabilities make some required subtasks not possible for some participants.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+              </ul>
+            </article>
+            <article id="definition-spatial" class="taxonomy-definition">
+              <h4 class="title is-4">Spatial coupling</h4>
+              <p class="task-meta">Coupling types</p>
+              <p>The task requires participants to act within overlapping regions of their workspaces, so each must act around the others to avoid obstruction and collision.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-temporal" class="taxonomy-definition">
+              <h4 class="title is-4">Temporal coupling</h4>
+              <p class="task-meta">Coupling types</p>
+              <p>A participant&#x27;s action depends on the timing of another participant&#x27;s action.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+              </ul>
+            </article>
+            <article id="definition-physical" class="taxonomy-definition">
+              <h4 class="title is-4">Physical coupling</h4>
+              <p class="task-meta">Coupling types</p>
+              <p>Participants interact through the same physical object or force chain, such that the force or motion applied by one participant directly affects another.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+          </section>
+          <section><h4 class="title is-4">Coupling mechanisms</h4>
+            <article id="definition-split-reach" class="taxonomy-definition">
+              <h4 class="title is-4">Split reach</h4>
+              <p class="task-meta">Coupling mechanisms</p>
+              <p>Required objects or destinations are divided across participants&#x27; reach regions, making some required subtasks accessible only to particular participants. This affects responsibility and action ordering.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+              </ul>
+            </article>
+            <article id="definition-co-push" class="taxonomy-definition">
+              <h4 class="title is-4">Co-push</h4>
+              <p class="task-meta">Coupling mechanisms</p>
+              <p>Participants must apply compatible forces on different parts of a shared object to control its motion while it remains supported by the floor. Success requires compatible force direction, timing, and ongoing adjustment.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+              </ul>
+            </article>
+            <article id="definition-co-balance" class="taxonomy-definition">
+              <h4 class="title is-4">Co-balance</h4>
+              <p class="task-meta">Coupling mechanisms</p>
+              <p>Participants must apply compatible forces on different parts of a shared object to control its motion while maintaining its orientation so the unsecured payload is retained. Success requires compatible force direction, timing, and ongoing adjustment.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+            <article id="definition-workspace-contention" class="taxonomy-definition">
+              <h4 class="title is-4">Workspace contention</h4>
+              <p class="task-meta">Coupling mechanisms</p>
+              <p>Required objects or destinations lie in overlapping workspace regions. Participants&#x27; simultaneous use of that space can accelerate progress through coordination or cause obstruction and interference.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+          </section>
+          <section><h4 class="title is-4">Coordination types</h4>
+            <article id="definition-serial" class="taxonomy-definition">
+              <h4 class="title is-4">Serial coordination</h4>
+              <p class="task-meta">Coordination types</p>
+              <p>Participants&#x27; actions must be executed sequentially.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-synchronous" class="taxonomy-definition">
+              <h4 class="title is-4">Synchronous coordination</h4>
+              <p class="task-meta">Coordination types</p>
+              <p>Participants&#x27; actions must be executed at the same time or with tightly coupled timing.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+            <article id="definition-spatial-coordination" class="taxonomy-definition">
+              <h4 class="title is-4">Spatial coordination</h4>
+              <p class="task-meta">Coordination types</p>
+              <p>Participants&#x27; actions must account for other dynamic participants to avoid unsafe or counterproductive interference.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-joint-manipulation" class="taxonomy-definition">
+              <h4 class="title is-4">Joint manipulation coordination</h4>
+              <p class="task-meta">Coordination types</p>
+              <p>Participants jointly manipulate a physically coupled object, such that each participant&#x27;s manipulation must account for the actions of the other.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+          </section>
+          <section><h4 class="title is-4">Collaborative skills</h4>
+            <article id="definition-partner-aware-placement" class="taxonomy-definition">
+              <h4 class="title is-4">Partner-aware placement</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>A participant places an object where the partner can access and use it for the purpose of allowing the partner to access or use it.</p>
+              <h5>Example</h5>
+              <p>A robot deliberately places a base cube at a location where its partner can stack the other cube on top. Placing a base cube at a marked target solely because it is the specified destination would not exercise this skill.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+              </ul>
+            </article>
+            <article id="definition-partner-reach-reasoning" class="taxonomy-definition">
+              <h4 class="title is-4">Partner-reach reasoning</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>A participant must account for the regions and objects a partner can physically reach and use that information to coordinate actions or object placements.</p>
+              <h5>Example</h5>
+              <p>In Transfer to bin (a cube must be placed in a bin), the robot near the cube recognizes that only its partner can reach the bin, so the partner must complete the placement.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+              </ul>
+            </article>
+            <article id="definition-role-allocation" class="taxonomy-definition">
+              <h4 class="title is-4">Role allocation</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>Participants resolve who will perform a distinct role or subtask when more than one participant is able to perform it.</p>
+              <h5>Example</h5>
+              <p>In the stacking tasks, either robot can take the role of placing the base cube. The participants must settle who will place their cube as the base.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-role-coordination" class="taxonomy-definition">
+              <h4 class="title is-4">Role coordination</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>A participant must perform subtasks that are its own responsibility while leaving the partner&#x27;s subtasks to the partner. Roles may be implicit from the scenario or settled through role allocation. This includes recognizing which subtasks fall to each participant, acting within one&#x27;s role, and withdrawing from subtasks outside one&#x27;s responsibility or those being completed by a partner.</p>
+              <h5>Example</h5>
+              <p>In Transfer to bin, the robot near the cube must recognize that retrieving and passing the cube is its responsibility, while the robot near the bin must recognize that receiving and placing it is its responsibility. A failure of role coordination can occur if the bin-side robot attempts to retrieve the initially inaccessible cube, or if the passer continues to pursue the placement after transferring the cube to its partner.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-shared-workspace-coordination" class="taxonomy-definition">
+              <h4 class="title is-4">Shared-workspace coordination</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>Participants must act around one another in shared, overlapping space while avoiding robot-robot collision and counterproductive interference.</p>
+              <h5>Example</h5>
+              <p>A robot can clear the shared placement area to allow its partner to stack a cube without interference.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-waiting" class="taxonomy-definition">
+              <h4 class="title is-4">Waiting</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>An action must be delayed, held, or limited based on the partner&#x27;s action or readiness.</p>
+              <h5>Example</h5>
+              <p>A robot can wait for its partner to complete a prerequisite placement, or for the partner to be ready to lift a shared object.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-stack-no-target" data-related-task>Stack, no target</a></li>
+                <li><a href="#task-stack-target" data-related-task>Stack, target</a></li>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+                <li><a href="#task-sort-cubes-near" data-related-task>Three-robot sort, cubes near</a></li>
+                <li><a href="#task-sort-bins-near" data-related-task>Three-robot sort, bins near</a></li>
+                <li><a href="#diagnostic-stack-no-target" data-related-task>Workspace-contention stack without a target</a></li>
+                <li><a href="#diagnostic-stack-target" data-related-task>Workspace-contention stack in a target region</a></li>
+              </ul>
+            </article>
+            <article id="definition-object-transfer" class="taxonomy-definition">
+              <h4 class="title is-4">Object transfer</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>Task-relevant control of or access to an object must pass from one participant to another.</p>
+              <h5>Example</h5>
+              <p>A robot can directly hand a cube to its partner, or place the cube within the partner&#x27;s reach so that the partner gains access to it.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-reciprocal-sort" data-related-task>Reciprocal sort</a></li>
+                <li><a href="#task-transfer-bin" data-related-task>Transfer to bin</a></li>
+              </ul>
+            </article>
+            <article id="definition-synchronized-action-execution" class="taxonomy-definition">
+              <h4 class="title is-4">Synchronized action execution</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>The participants&#x27; actions must be executed at the same time or with tightly coupled timing.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+            <article id="definition-joint-manipulation-adaptation" class="taxonomy-definition">
+              <h4 class="title is-4">Joint manipulation adaptation</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>Participants must adjust ongoing actions in response to the partner&#x27;s effect on a shared object.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-push" data-related-task>Co-push</a></li>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+            <article id="definition-shared-object-stabilization" class="taxonomy-definition">
+              <h4 class="title is-4">Shared-object stabilization</h4>
+              <p class="task-meta">Collaborative skills</p>
+              <p>Participants must maintain useful support or orientation while jointly manipulating an object.</p>
+              <h5>Example</h5>
+              <p>Partners transporting a shared block can adjust its orientation to maintain support of an unsecured cube.</p>
+              <h5>Related tasks</h5>
+              <ul>
+                <li><a href="#task-co-balance" data-related-task>Co-balance</a></li>
+              </ul>
+            </article>
+          </section>
+        </details>
+        <dialog id="task-dialog" class="task-dialog" aria-labelledby="task-dialog-title">
+          <button class="dialog-close delete is-large" type="button" aria-label="Close details"></button>
+          <button class="button is-small back-to-task" type="button" hidden>Back to task</button>
+          <div class="task-dialog-content content"></div>
+          <div class="taxonomy-dialog-content content" hidden></div>
+        </dialog>
+      </div>
+    </section>
+  </main>
+
+  <!-- Template attribution -->
+  <footer class="footer">
+    <div class="container"><div class="columns is-centered"><div class="column is-8 content">
+      <p>Website adapted from the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a> and <a href="https://nerfies.github.io/" target="_blank" rel="noopener">Nerfies</a>. Modified for PeerVLA-Bench. The website template is licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+    </div></div></div>
+  </footer>
+</body>
+</html>
