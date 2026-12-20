@@ -108,6 +108,7 @@
   <script defer src="static/js/bulma-carousel.min.js"></script>
   <!-- <script defer src="static/js/bulma-slider.min.js"></script> -->
   <script defer src="static/js/index.js"></script>
+  <script defer src="static/js/result-views.js"></script>
 
   <!-- Structured Data for Academic Papers -->
   <!--
@@ -375,14 +376,20 @@
             <caption class="has-text-left has-text-weight-semibold pb-3">Workspace-contention results</caption>
             <thead><tr><th rowspan="2" scope="col">Policy</th><th rowspan="2" scope="col">Diagnostic</th><th colspan="3" scope="colgroup">Success rate</th><th colspan="3" scope="colgroup"><span class="mean-tts">TTS</span> (s)</th><th colspan="3" scope="colgroup">Robot-robot contact (both)</th></tr><tr><th scope="col">Both</th><th scope="col">Single</th><th scope="col">ΔSR (pp) ↑</th><th scope="col">Both</th><th scope="col">Single</th><th scope="col">R<sub>TTS</sub> ↑</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
             <tbody>
-              <tr><th scope="row">π0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
-              <tr><th scope="row">π0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
-              <tr><th scope="row">G0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
-              <tr><th scope="row">G0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
-              <tr><th scope="row">Cosmos Nano</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
-              <tr><th scope="row">Cosmos Nano</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
-              <tr><th scope="row">Cosmos Edge</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
-              <tr><th scope="row">Cosmos Edge</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
+              <tr><th scope="rowgroup" rowspan="2">π0.5</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" rowspan="2">G0.5</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" rowspan="2">Cosmos Nano</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
+            </tbody>
+            <tbody>
+              <tr><th scope="rowgroup" rowspan="2">Cosmos Edge</th><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></th><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></th><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
             </tbody>
           </table>
         </div>
