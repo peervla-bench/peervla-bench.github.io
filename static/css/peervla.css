@@ -4,7 +4,12 @@
 #main-content > .section[id] { scroll-margin-top: 1rem; }
 .content figure.paper-figure { margin: 2rem 0; }
 .paper-figure figcaption { margin-top: .75rem; font-size: .95rem; color: var(--text-secondary); }
-.content figure.failure-figure { max-width: 760px; margin-left: auto; margin-right: auto; }
+/* Individual panels of the four-example failure figure. */
+.failure-scene { aspect-ratio: 1090 / 727; background-image: url('../images/peervla/failure_modes_tight.png'); background-size: 201.835% auto; background-repeat: no-repeat; }
+.failure-scene-a { background-position: left top; }
+.failure-scene-b { background-position: right top; }
+.failure-scene-c { background-position: left bottom; }
+.failure-scene-d { background-position: right bottom; }
 .paper-table { margin: 1.5rem 0 2.5rem; }
 .paper-table:focus-visible, .metric-notes > summary:focus-visible, .taxonomy-notes > summary:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
 .paper-table td, .paper-table th { vertical-align: middle; }

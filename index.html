@@ -387,12 +387,31 @@
           </table>
         </div>
 
-        <h3 class="title is-4">Failure analysis</h3>
-        <p>Qualitative analysis identifies recurring failures involving role coordination, role allocation, shared-workspace coordination, and waiting.</p>
-        <figure class="paper-figure failure-figure">
-          <a class="image" href="static/images/peervla/failure_modes_tight.png" target="_blank" rel="noopener" aria-label="Open examples of observed failure modes at full size"><img src="static/images/peervla/failure_modes_tight.png" alt="Four examples show agents reaching for their partner's cube, competing for the same cube, obstructing a receiver's grasp, and reaching before a transfer begins." loading="lazy"></a>
-          <figcaption>Representative failures from the paper: role coordination, role allocation, shared-workspace coordination, and waiting.</figcaption>
-        </figure>
+        <h3 class="title is-4" id="failure-analysis">Failure analysis</h3>
+        <p>To complement the quantitative results, we analyzed videos from the collaborative trials and identified four recurring failure modes associated with collaborative skills. We categorize each failure according to the coordination skill that the agents fail to perform.</p>
+        <div class="columns is-multiline is-variable is-4 mt-4">
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-a" role="img" aria-label="Both robots reach for their partner's cube during stacking without a target."></div>
+            <h4 class="title is-5 mt-4 mb-2">Role coordination</h4>
+            <p>Agents often fail to execute subtasks that are their own responsibility and instead attempt subtasks that are their partner's responsibility. The no-target stacking example shows both agents reaching for the partner's out-of-reach cube rather than acting on the cube within their own reach.</p>
+          </article>
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-b" role="img" aria-label="Both robots reach for the same cube in target-region stacking."></div>
+            <h4 class="title is-5 mt-4 mb-2">Role allocation</h4>
+            <p>When either agent could perform a subtask, both often select it simultaneously. The target-region stacking example shows both agents reaching for the same cube, obstructing one another, and repeatedly pushing each other aside instead of establishing exclusive roles.</p>
+          </article>
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-c" role="img" aria-label="The passing robot remains in the receiver's path during transfer to the bin."></div>
+            <h4 class="title is-5 mt-4 mb-2">Shared-workspace coordination</h4>
+            <p>Agents frequently fail to avoid obstruction and interference in the shared space. In the transfer-to-bin example, the passing agent places the cube within the receiving agent's reach but does not move away, preventing the receiver from grasping it. Interference is also common. In a three-robot sort task, two agents transporting cubes along intersecting trajectories failed to coordinate actions safely and instead collided, causing a cube to be dropped.</p>
+          </article>
+          <article class="column is-half-tablet">
+            <div class="failure-scene failure-scene-d" role="img" aria-label="The receiving robot reaches for the cube before the transfer begins."></div>
+            <h4 class="title is-5 mt-4 mb-2">Waiting</h4>
+            <p>Agents also act before their partners complete prerequisite actions rather than waiting. The transfer-to-bin example shows a trial in which the receiving agent reaches for the cube before the passing agent initiates the transfer, obstructing the handoff. In another trial, the passing agent pulls the cube back after the receiver has grasped it, even though its own role is complete. These behaviors suggest that current VLAs do not reliably represent when to remain inactive while waiting for a partner.</p>
+          </article>
+        </div>
+        <p class="is-size-7"><a class="has-text-link" href="static/images/peervla/failure_modes_tight.png" target="_blank" rel="noopener">View the full failure-example figure</a></p>
 
         <h3 class="title is-4">Heterogeneous-policy teams</h3>
         <p>We also evaluate two teams with heterogeneous policy pairings on the collaborative manipulation tasks. Cosmos Nano + π0.5 achieves a task-averaged SR of 11.25% (9/84 successes), compared with 3.75% (3/84) for π0.5 + Cosmos Edge.</p>
