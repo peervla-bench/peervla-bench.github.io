@@ -199,7 +199,7 @@
             <span class="link-block is-inline-block"><a class="button is-normal is-rounded is-dark" href="leaderboard.html">Leaderboard · Coming soon</a></span>
           </div>
           <nav class="section-links is-flex is-flex-wrap-wrap is-justify-content-center mt-5" aria-label="Page sections">
-            <a href="#abstract">Abstract</a><a href="#methods">Methods</a><a href="#benchmark">Benchmark</a><a href="#experiments">Experiments and Results</a><a href="#discussion">Discussion</a>
+            <a href="#abstract">Abstract</a><a href="#methods">Methods</a><a href="#benchmark">Benchmark</a><a href="tasks.html">Tasks and terminology</a><a href="#experiments">Experiments and Results</a><a href="#discussion">Discussion</a>
           </nav>
         </div>
       </div>
@@ -278,18 +278,23 @@
           <a class="image" href="static/images/peervla/tasks.png" target="_blank" rel="noopener" aria-label="Open all eight task images and layouts at full size"><img src="static/images/peervla/tasks.png" alt="Eight tasks in a two-by-four grid, each with a simulation image and top-down layout: two stacking tasks, reciprocal sort, transfer and store, co-push, co-balance, and two three-robot sorting layouts." loading="lazy" width="2520" height="1912"></a>
           <figcaption>Eight collaboration-necessary tasks, with rendered scenes and bird's-eye layouts.</figcaption>
         </figure>
-        <!--
-        <h3 class="title is-4">Task taxonomy</h3>
-        <div class="table-container paper-table">
-          <table class="table is-striped is-fullwidth">
-            <caption>Tasks and taxonomy</caption>
-            <thead><tr><th scope="col">Collaborative task</th><th scope="col">Matched single-arm task</th><th scope="col">Mechanism</th><th scope="col">Coupling types</th><th scope="col">Coordination types</th><th scope="col">Skills</th></tr></thead>
+        <div class="table-container paper-table task-explorer">
+          <table class="table is-fullwidth is-hoverable">
+            <caption class="has-text-left has-text-weight-semibold pb-3">Collaborative tasks and matched single-arm controls</caption>
+            <thead><tr><th scope="col">Collaborative task</th><th scope="col">Matched single-arm task</th><th scope="col">Robots</th></tr></thead>
             <tbody>
-              <tr><td colspan="6">TODO: Add revised task mappings.</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-stack-no-target">Stack, no target</a></th><td><a class="task-link" href="tasks.html#single-stack-no-target">Stack, no target</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-stack-target">Stack, target</a></th><td><a class="task-link" href="tasks.html#single-stack-target">Stack, target</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-reciprocal-sort">Reciprocal sort</a></th><td><a class="task-link" href="tasks.html#single-sort-cube">Sort cube to target</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-transfer-bin">Transfer to bin</a></th><td><a class="task-link" href="tasks.html#single-store-bin">Store in fixed bin</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-co-push">Co-push</a></th><td><a class="task-link" href="tasks.html#single-guided-push">Guided push</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-co-balance">Co-balance</a></th><td><a class="task-link" href="tasks.html#single-top-handle-lift">Top-handle lift balance control</a></td><td>2</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-sort-cubes-near">Three-robot sort, cubes near</a></th><td><a class="task-link" href="tasks.html#single-sort-cube-front">Match cube and bin, cube front</a></td><td>3</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#task-sort-bins-near">Three-robot sort, bins near</a></th><td><a class="task-link" href="tasks.html#single-sort-bin-front">Match cube and bin, bin front</a></td><td>3</td></tr>
             </tbody>
           </table>
         </div>
-        -->
+        <p>See <a class="task-link has-text-link" href="tasks.html">Tasks and terminology</a> for the complete task taxonomy, evaluated prompts, and benchmark details.</p>
       </div>
     </section>
 
@@ -341,14 +346,14 @@
             <thead><tr><th rowspan="2" scope="col">Task</th><th colspan="2" scope="colgroup">π0.5</th><th colspan="2" scope="colgroup">G0.5</th><th colspan="2" scope="colgroup">Cosmos Nano</th><th colspan="2" scope="colgroup">Cosmos Edge</th></tr>
               <tr><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th><th scope="col">SR ↑</th><th scope="col"><span class="mean-tts">TTS</span> (s) ↓</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Stack, no target</th><td>5/10</td><td>44.05</td><td>0/10</td><td>--</td><td>7/10</td><td>28.25</td><td>1/10</td><td>68.00</td></tr>
-              <tr><th scope="row">Stack, target</th><td>1/10</td><td>80.27</td><td>0/10</td><td>--</td><td>6/10</td><td>57.27</td><td>0/10</td><td>--</td></tr>
-              <tr><th scope="row">Store in fixed bin</th><td>10/10</td><td>20.09</td><td>8/10</td><td>39.39</td><td>10/10</td><td>21.20</td><td>8/10</td><td>21.95</td></tr>
-              <tr><th scope="row">Sort cube to target</th><td>0/10</td><td>--</td><td>4/10</td><td>33.08</td><td>10/10</td><td>25.61</td><td>2/10</td><td>37.30</td></tr>
-              <tr><th scope="row">Match cube and bin, bin front</th><td>9/10</td><td>31.36</td><td>6/10</td><td>37.91</td><td>10/10</td><td>17.67</td><td>9/10</td><td>16.81</td></tr>
-              <tr><th scope="row">Match cube and bin, cube front</th><td>7/10</td><td>14.61</td><td>0/10</td><td>--</td><td>10/10</td><td>14.62</td><td>1/10</td><td>15.53</td></tr>
-              <tr><th scope="row">Guided push</th><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td></tr>
-              <tr><th scope="row">Top-handle lift balance control</th><td>2/10</td><td>61.00</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>1/10</td><td>81.40</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-stack-no-target">Stack, no target</a></th><td>5/10</td><td>44.05</td><td>0/10</td><td>--</td><td>7/10</td><td>28.25</td><td>1/10</td><td>68.00</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-stack-target">Stack, target</a></th><td>1/10</td><td>80.27</td><td>0/10</td><td>--</td><td>6/10</td><td>57.27</td><td>0/10</td><td>--</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-store-bin">Store in fixed bin</a></th><td>10/10</td><td>20.09</td><td>8/10</td><td>39.39</td><td>10/10</td><td>21.20</td><td>8/10</td><td>21.95</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-sort-cube">Sort cube to target</a></th><td>0/10</td><td>--</td><td>4/10</td><td>33.08</td><td>10/10</td><td>25.61</td><td>2/10</td><td>37.30</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-sort-bin-front">Match cube and bin, bin front</a></th><td>9/10</td><td>31.36</td><td>6/10</td><td>37.91</td><td>10/10</td><td>17.67</td><td>9/10</td><td>16.81</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-sort-cube-front">Match cube and bin, cube front</a></th><td>7/10</td><td>14.61</td><td>0/10</td><td>--</td><td>10/10</td><td>14.62</td><td>1/10</td><td>15.53</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-guided-push">Guided push</a></th><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td></tr>
+              <tr><th scope="row"><a class="task-link" href="tasks.html#single-top-handle-lift">Top-handle lift balance control</a></th><td>2/10</td><td>61.00</td><td>0/10</td><td>--</td><td>0/10</td><td>--</td><td>1/10</td><td>81.40</td></tr>
               <tr class="has-text-weight-bold"><th scope="row">Overall</th><td>34/80</td><td>--</td><td>18/80</td><td>--</td><td>53/80</td><td>--</td><td>22/80</td><td>--</td></tr>
             </tbody>
           </table>
@@ -370,14 +375,14 @@
             <caption class="has-text-left has-text-weight-semibold pb-3">Workspace-contention results</caption>
             <thead><tr><th rowspan="2" scope="col">Policy</th><th rowspan="2" scope="col">Diagnostic</th><th colspan="3" scope="colgroup">Success rate</th><th colspan="3" scope="colgroup"><span class="mean-tts">TTS</span> (s)</th><th colspan="3" scope="colgroup">Robot-robot contact (both)</th></tr><tr><th scope="col">Both</th><th scope="col">Single</th><th scope="col">ΔSR (pp) ↑</th><th scope="col">Both</th><th scope="col">Single</th><th scope="col">R<sub>TTS</sub> ↑</th><th scope="col">CT ↓</th><th scope="col">CR (%) ↓</th><th scope="col">PCR (%) ↓</th></tr></thead>
             <tbody>
-              <tr><th scope="row">π0.5</th><td>Stack, no target</td><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
-              <tr><th scope="row">π0.5</th><td>Stack, target</td><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
-              <tr><th scope="row">G0.5</th><td>Stack, no target</td><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
-              <tr><th scope="row">G0.5</th><td>Stack, target</td><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
-              <tr><th scope="row">Cosmos Nano</th><td>Stack, no target</td><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
-              <tr><th scope="row">Cosmos Nano</th><td>Stack, target</td><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
-              <tr><th scope="row">Cosmos Edge</th><td>Stack, no target</td><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
-              <tr><th scope="row">Cosmos Edge</th><td>Stack, target</td><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
+              <tr><th scope="row">π0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>35%</td><td>80%</td><td>-45</td><td>59.89</td><td>35.70</td><td>0.60</td><td>20/20</td><td>55.7</td><td>57.0</td></tr>
+              <tr><th scope="row">π0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>5%</td><td>30%</td><td>-25</td><td>36.47</td><td>27.67</td><td>0.76</td><td>20/20</td><td>39.9</td><td>40.3</td></tr>
+              <tr><th scope="row">G0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>15%</td><td>40%</td><td>-25</td><td>59.04</td><td>54.18</td><td>0.92</td><td>18/20</td><td>14.2</td><td>14.3</td></tr>
+              <tr><th scope="row">G0.5</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>0%</td><td>0%</td><td>0</td><td>--</td><td>--</td><td>--</td><td>20/20</td><td>43.8</td><td>43.8</td></tr>
+              <tr><th scope="row">Cosmos Nano</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>50%</td><td>100%</td><td>-50</td><td>41.49</td><td>30.05</td><td>0.72</td><td>19/20</td><td>36.8</td><td>40.6</td></tr>
+              <tr><th scope="row">Cosmos Nano</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>35%</td><td>65%</td><td>-30</td><td>47.83</td><td>35.34</td><td>0.74</td><td>20/20</td><td>39.5</td><td>41.7</td></tr>
+              <tr><th scope="row">Cosmos Edge</th><td><a class="task-link" href="tasks.html#diagnostic-stack-no-target">Stack, no target</a></td><td>0%</td><td>5%</td><td>-5</td><td>--</td><td>37.07</td><td>--</td><td>16/20</td><td>24.5</td><td>24.5</td></tr>
+              <tr><th scope="row">Cosmos Edge</th><td><a class="task-link" href="tasks.html#diagnostic-stack-target">Stack, target</a></td><td>0%</td><td>15%</td><td>-15</td><td>--</td><td>64.00</td><td>--</td><td>20/20</td><td>47.9</td><td>47.9</td></tr>
             </tbody>
           </table>
         </div>

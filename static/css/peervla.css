@@ -31,3 +31,92 @@
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Task taxonomy and detail views. */
+#benchmark > .container, #benchmark-details > .container { width: 100%; min-width: 0; }
+.task-explorer th, .task-explorer td { font-size: .9rem; }
+.task-explorer th:last-child, .task-explorer td:last-child { text-align: center; width: 5rem; }
+.content .taxonomy-terms { display: flex; flex-wrap: wrap; gap: .25rem 1rem; list-style: none; margin: 0; padding: 0; }
+.content .taxonomy-terms li { margin: 0; }
+.taxonomy-terms a { display: block; }
+.taxonomy-table table { min-width: 45rem; font-size: .9rem; }
+.taxonomy-table th, .taxonomy-table td { vertical-align: top; }
+.taxonomy-table thead th { background: var(--background-accent); }
+.taxonomy-table a[data-definition], .task-taxonomy a[data-definition], .taxonomy-terms a[data-definition], .supporting-task a[data-definition] { text-decoration: underline dotted; text-underline-offset: .2rem; }
+.task-link, [data-related-task] { text-decoration: underline; text-underline-offset: .2rem; }
+.task-explorer th .task-link, .taxonomy-table th .task-link { display: block; }
+.task-description, .taxonomy-definition { padding: 1rem 0 2rem; }
+.task-meta { color: var(--text-secondary); }
+.task-media { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1rem; align-items: center; margin: 1.5rem 0; }
+.task-media video { width: 100%; aspect-ratio: 16 / 9; background: #111; }
+/* Show each 600 x 430 layout from the shared 2520 x 1912 task figure. */
+.task-tile { aspect-ratio: 600 / 430; background-image: url('../images/peervla/tasks.png'); background-size: 420% auto; }
+.task-tile-0 { background-position: 1.25% 30.634%; }
+.task-tile-1 { background-position: 33.75% 30.634%; }
+.task-tile-2 { background-position: 66.25% 30.634%; }
+.task-tile-3 { background-position: 98.75% 30.634%; }
+.task-tile-4 { background-position: 1.25% 91.903%; }
+.task-tile-5 { background-position: 33.75% 91.903%; }
+.task-tile-6 { background-position: 66.25% 91.903%; }
+.task-tile-7 { background-position: 98.75% 91.903%; }
+.task-dialog { width: min(980px, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); padding: 2rem; border: 0; border-radius: 10px; color: var(--text-primary); background: var(--background-primary); }
+.task-dialog::backdrop { background: rgb(15 23 42 / .6); }
+.dialog-close { position: sticky; top: 0; float: right; z-index: 1; }
+.dialog-open { overflow: hidden; }
+.task-dialog .back-to-task { margin-bottom: 1rem; }
+.task-dialog [hidden], #task-catalog[hidden], #taxonomy-definitions[hidden] { display: none; }
+.task-taxonomy, .task-example { padding: 1rem; margin: 1.5rem 0; background: var(--background-secondary); }
+.task-taxonomy summary, .task-example summary, #taxonomy-definitions summary { cursor: pointer; font-weight: 600; }
+.task-taxonomy dt { font-weight: 600; margin-top: .8rem; }
+.task-taxonomy dd { margin-left: 0; }
+.task-dialog a:focus-visible, .taxonomy-table a:focus-visible, .taxonomy-terms a:focus-visible, .task-explorer a:focus-visible, .task-dialog button:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
+@media screen and (max-width: 600px) {
+  .task-explorer th, .task-explorer td { font-size: .85rem; padding: .5rem .3rem; }
+  .task-explorer th:last-child, .task-explorer td:last-child { width: 3rem; }
+  .task-media { grid-template-columns: 1fr; }
+  .task-tile { width: min(100%, 320px); margin: auto; }
+  .task-dialog { padding: 1rem; }
+}
+
+/* Expandable taxonomy categories. */
+.taxonomy-accordion { margin: 1rem 0 .5rem; }
+.taxonomy-accordion details { border-bottom: 1px solid var(--border-color); }
+.taxonomy-accordion summary {
+  display: grid;
+  grid-template-columns: 1rem minmax(8rem, 26%) 1fr;
+  gap: .75rem;
+  align-items: start;
+  padding: .8rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+.taxonomy-accordion summary::-webkit-details-marker { display: none; }
+.taxonomy-accordion summary::before { content: '▸'; color: var(--text-secondary); }
+.taxonomy-accordion details[open] summary::before { content: '▾'; }
+.taxonomy-accordion summary:hover { background: var(--background-secondary); }
+.taxonomy-accordion summary:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+.taxonomy-category { font-weight: 600; }
+.taxonomy-row-terms { padding: .6rem 1rem; background: var(--background-accent); }
+@media screen and (max-width: 600px) {
+  .taxonomy-accordion summary { grid-template-columns: 1rem 1fr; gap: .2rem .5rem; }
+  .taxonomy-accordion summary > span:last-child { grid-column: 2; }
+}
+
+/* Single-arm and diagnostic task details. */
+.supporting-task-overview { display: grid; grid-template-columns: 1.1fr 1fr; align-items: start; gap: 1.5rem; margin: 1rem 0 1.5rem; }
+.supporting-task-overview > div { min-width: 0; }
+.content .supporting-still { margin: 0; }
+.supporting-still img { width: 100%; height: auto; }
+.supporting-still figcaption { margin-top: .5rem; color: var(--text-secondary); font-size: .9rem; }
+.matched-task-table th .task-link { display: block; }
+.matched-task-table a:focus-visible, .supporting-task a:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
+@media screen and (max-width: 600px) {
+  .supporting-task-overview { grid-template-columns: 1fr; gap: 1rem; }
+  .content .supporting-still { width: min(100%, 450px); margin: auto; }
+}
+
+/* Robot-relative task comparisons. */
+.content .comparison-figure { margin: .75rem 0 0; }
+.comparison-figure img { width: 100%; height: auto; }
+.comparison-figure figcaption { margin-top: .5rem; color: var(--text-secondary); font-size: .9rem; }
+.task-comparison { margin-top: 1.5rem; }
