@@ -253,7 +253,7 @@
         <h2 class="title is-3 has-text-centered">Methods</h2>
         <p>PeerVLA-Bench studies collaboration between independently operating embodied agents. Each agent controls only its own robot and receives its own task instruction, camera observations, and proprioception. Agents do not receive privileged access to a partner's observations, state, intended actions, or controller internals, and do not exchange explicit messages. Coordination must arise through the shared physical environment.</p>
         <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/main_fig_PeerVLA-Bench_2o.png" target="_blank" rel="noopener" aria-label="Open the independent-agent overview at full size"><img src="static/images/peervla/main_fig_PeerVLA-Bench_2o.png" alt="Two independent agents receive their own camera observations, proprioception, and task instructions, then act in a shared simulated environment." loading="lazy" width="2200"></a>
+          <a class="image" href="static/images/peervla/independent_agent_overview.png" target="_blank" rel="noopener" aria-label="Open the independent-agent overview at full size"><img src="static/images/peervla/independent_agent_overview.png" alt="Two independent agents receive their own camera observations, proprioception, and task instructions, then act in a shared simulated environment." loading="lazy" width="2200"></a>
           <figcaption>Independent embodied VLA agents interact through a shared environment on tasks that require collaboration.</figcaption>
         </figure>
         <p>A single policy checkpoint is evaluated across tasks and robot roles, targeting transferable collaborative capability rather than task-specific or role-specific policies. Matched single-arm competency tasks assess prerequisite manipulation skills, while separate workspace-contention diagnostics examine the effect of an additional active robot on individually solvable tasks.</p>
@@ -329,15 +329,15 @@
             </tbody>
           </table>
         </div>
-        <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/fig_collab_radar_contact.png" target="_blank" rel="noopener" aria-label="Open collaborative contact plots at full size"><img src="static/images/peervla/fig_collab_radar_contact.png" alt="Two radar plots compare contact rate and step-pooled contact rate across eight tasks and four models." loading="lazy"></a>
+        <figure class="paper-figure contact-figure">
+          <a class="image" href="static/images/peervla/collaborative_contact_radar.png" target="_blank" rel="noopener" aria-label="Open collaborative contact plots at full size"><img src="static/images/peervla/collaborative_contact_radar.png" alt="Two radar plots compare contact rate and step-pooled contact rate across eight tasks and four models." loading="lazy" width="2200" height="1154"></a>
           <figcaption>Robot-robot contact across the eight collaborative tasks: CR on the left and PCR on the right.</figcaption>
         </figure>
 
         <h3 class="title is-4">Single-arm manipulation competency</h3>
         <p>Across 320 single-arm control trials, the four baselines achieve 127 successes (39.7%), compared with 13 successes (4.1%) on collaborative tasks. In eight policy-task pairs, a policy succeeds on at least 7/10 control trials but fails on every corresponding collaborative trial. Cosmos Nano achieves 10/10 successes on each single-arm sorting control, but 0/10 on each corresponding collaborative task: reciprocal sorting, three-robot sorting with bins near, and three-robot sorting with cubes near.</p>
         <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/fig_competency_vs_collab_pi.png" target="_blank" rel="noopener" aria-label="Open competency and collaboration comparison at full size"><img src="static/images/peervla/fig_competency_vs_collab_pi.png" alt="Success rates for four models across eight matched task pairs, with wide outlined bars for single-arm controls and thin solid bars for collaborative tasks." loading="lazy"></a>
+          <a class="image" href="static/images/peervla/competency_vs_collaboration.png" target="_blank" rel="noopener" aria-label="Open competency and collaboration comparison at full size"><img src="static/images/peervla/competency_vs_collaboration.png" alt="Success rates for four models across eight matched task pairs, with wide outlined bars for single-arm controls and thin solid bars for collaborative tasks." loading="lazy" width="2200" height="776"></a>
           <figcaption>Success on collaborative tasks and matched single-arm competency tasks, with ten trials per task and model.</figcaption>
         </figure>
 <div class="table-container paper-table" tabindex="0" role="region" aria-label="Single-arm competency results">
@@ -367,7 +367,7 @@
           <p class="mt-4">ΔSR is both-robot SR minus pooled single-robot SR in percentage points. The time to success ratio, R<sub>TTS</sub>, is single-robot <span class="mean-tts">TTS</span> divided by both-robot <span class="mean-tts">TTS</span>, defined only when the single-robot and two-robot groups each have at least one successful trial.</p>
         </details>
         <figure class="paper-figure">
-          <a class="image" href="static/images/peervla/diagnostics_dumbbell_other_absent_20_10_10.png" target="_blank" rel="noopener" aria-label="Open workspace-contention comparisons at full size"><img src="static/images/peervla/diagnostics_dumbbell_other_absent_20_10_10.png" alt="Success, successful-trial completion time, and contact comparisons for the two stacking diagnostics across four models." loading="lazy"></a>
+          <a class="image" href="static/images/peervla/workspace_contention_comparison.png" target="_blank" rel="noopener" aria-label="Open workspace-contention comparisons at full size"><img src="static/images/peervla/workspace_contention_comparison.png" alt="Success, successful-trial completion time, and contact comparisons for the two stacking diagnostics across four models." loading="lazy" width="2200" height="689"></a>
           <figcaption>Workspace-contention comparisons between two active robots and pooled single-robot baselines. Each condition contains 20 trials.</figcaption>
         </figure>
 <div class="table-container paper-table" tabindex="0" role="region" aria-label="Workspace-contention results">
@@ -411,7 +411,7 @@
             <p>Agents also act before their partners complete prerequisite actions rather than waiting. The transfer-to-bin example shows a trial in which the receiving agent reaches for the cube before the passing agent initiates the transfer, obstructing the handoff. In another trial, the passing agent pulls the cube back after the receiver has grasped it, even though its own role is complete. These behaviors suggest that current VLAs do not reliably represent when to remain inactive while waiting for a partner.</p>
           </article>
         </div>
-        <p class="is-size-7"><a class="has-text-link" href="static/images/peervla/failure_modes_tight.png" target="_blank" rel="noopener">View the full failure-example figure</a></p>
+        <p class="is-size-7"><a class="has-text-link" href="static/images/peervla/failure_modes.png" target="_blank" rel="noopener">View the full failure-example figure</a></p>
 
         <h3 class="title is-4">Heterogeneous-policy teams</h3>
         <p>We also evaluate two teams with heterogeneous policy pairings on the collaborative manipulation tasks. Cosmos Nano + π0.5 achieves a task-averaged SR of 11.25% (9/84 successes), compared with 3.75% (3/84) for π0.5 + Cosmos Edge.</p>
